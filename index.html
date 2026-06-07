@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Singapore Test Papers Library</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>📚 Singapore Test Papers Library</h1>
+            <p class="subtitle">Browse and view Primary 3 test papers from Singapore schools</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Statistics Section -->
+        <section class="stats">
+            <div class="stat-card">
+                <div class="stat-number" id="total-papers">0</div>
+                <div class="stat-label">Total Papers</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number" id="total-subjects">4</div>
+                <div class="stat-label">Subjects</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number" id="total-years">0</div>
+                <div class="stat-label">Years</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number" id="total-schools">0</div>
+                <div class="stat-label">Schools</div>
+            </div>
+        </section>
+
+        <!-- Filter Section -->
+        <section class="filters">
+            <div class="filter-group">
+                <label for="year-filter">📅 Year:</label>
+                <select id="year-filter">
+                    <option value="">All Years</option>
+                </select>
+            </div>
+            <div class="filter-group">
+                <label for="subject-filter">📖 Subject:</label>
+                <select id="subject-filter">
+                    <option value="">All Subjects</option>
+                    <option value="English">English</option>
+                    <option value="Chinese">Chinese</option>
+                    <option value="Maths">Maths</option>
+                    <option value="Science">Science</option>
+                </select>
+            </div>
+            <div class="filter-group">
+                <label for="type-filter">📝 Type:</label>
+                <select id="type-filter">
+                    <option value="">All Types</option>
+                    <option value="WA1">WA1</option>
+                    <option value="WA2">WA2</option>
+                    <option value="WA3">WA3</option>
+                    <option value="CA1">CA1</option>
+                    <option value="CA2">CA2</option>
+                    <option value="SA1">SA1</option>
+                    <option value="SA2">SA2</option>
+                </select>
+            </div>
+            <div class="filter-group">
+                <label for="search-box">🔍 Search School:</label>
+                <input type="text" id="search-box" placeholder="Search by school name...">
+            </div>
+            <button id="clear-filters" class="btn-clear">Clear Filters</button>
+        </section>
+
+        <!-- Results Count -->
+        <div class="results-info">
+            <span id="results-count">Loading papers...</span>
+        </div>
+
+        <!-- Papers Grid -->
+        <section class="papers-grid" id="papers-grid">
+            <!-- Papers will be loaded here dynamically -->
+        </section>
+
+        <!-- Loading Indicator -->
+        <div class="loading" id="loading">
+            <div class="spinner"></div>
+            <p>Loading test papers...</p>
+        </div>
+
+        <!-- No Results Message -->
+        <div class="no-results" id="no-results" style="display: none;">
+            <p>😔 No papers found matching your filters.</p>
+            <p>Try adjusting your filters or clearing them.</p>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>© 2026 Singapore Test Papers Library | <a href="https://github.com/Anindya088/testpapers-downloader" target="_blank">View on GitHub</a></p>
+            <p class="disclaimer">Educational purposes only. Respect the terms of service of source websites.</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
