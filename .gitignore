@@ -1,0 +1,30 @@
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# PowerShell
+*.ps1xml
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+temp/
+
+# Note: PDFs are included in the repo for now
+# Uncomment below if you want to exclude them
+# data/**/*.pdf
+
+# Personal notes
+notes.txt
+TODO.txt

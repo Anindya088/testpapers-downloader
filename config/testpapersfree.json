@@ -1,0 +1,55 @@
+{
+  "name": "TestPapersFree.com",
+  "description": "Singapore school test papers - Primary, Secondary, and JC levels",
+  "base_url": "https://www.testpapersfree.com",
+  "listing_url_template": "{base_url}/{level_lower}/?level={level}&year={year}&subject={subject}&type={type}&school=%25&Submit=Show+Test+Papers",
+  "pdf_url_template": "{base_url}/pdfs/{level}_{subject}_{year}_{type}_{school}.pdf",
+  "levels": {
+    "primary": ["P1", "P2", "P3", "P4", "P5", "P6"],
+    "secondary": ["S1", "S2", "S3", "S4", "O-Level"],
+    "jc": ["A-Level"]
+  },
+  "subjects": {
+    "primary": ["English", "Chinese", "Maths", "Science", "Tamil", "Malay", "Hindi"],
+    "secondary": ["English", "Chinese", "Maths", "Science", "Physics", "Chemistry", "Biology", "Geography", "History"],
+    "jc": ["Physics", "Chemistry", "Biology", "Maths", "Economics", "Geography", "History", "GP"]
+  },
+  "assessment_types": {
+    "primary_new": ["WA1", "WA2", "WA3", "SA2"],
+    "primary_old": ["CA1", "SA1", "CA2", "SA2"],
+    "secondary": ["SA1", "SA2", "Prelims"],
+    "jc": ["Prelims"]
+  },
+  "title_patterns": [
+    {
+      "format": "modern",
+      "regex": "^P(\\d+)\\s+(\\w+)\\s+(\\d+)\\s+(\\w+)\\s*-\\s*(.+)$",
+      "groups": ["level_num", "subject", "year", "type", "school"],
+      "example": "P3 English 2025 WA1 - ACS Junior"
+    },
+    {
+      "format": "older",
+      "regex": "^Primary\\s+(\\d+)\\s+(\\w+)\\s+(\\w+)\\s+(\\d+)\\s*-\\s*(.+)$",
+      "groups": ["level_num", "subject", "type", "year", "school"],
+      "example": "Primary 3 Chinese CA1 2016 - Singapore Chinese Girls",
+      "note": "Type and Year are swapped compared to modern format"
+    }
+  ],
+  "pagination": {
+    "format": "&page={page_number}",
+    "detection": "Check for 'page={next}' link in HTML"
+  },
+  "rate_limiting": {
+    "delay_between_requests_ms": 300,
+    "timeout_page_sec": 15,
+    "timeout_pdf_head_sec": 5,
+    "timeout_pdf_download_sec": 30
+  },
+  "notes": [
+    "Years 2016-2018, 2021, 2023: Papers listed but PDFs return 404",
+    "Years 2019-2020, 2022, 2024-2025: PDFs available",
+    "School names require variation testing (10+ variations per school)",
+    "Subject filter: %25 for all, or specific subject name",
+    "Type filter: %25 for all, or specific type (WA1, SA2, etc.)"
+  ]
+}
