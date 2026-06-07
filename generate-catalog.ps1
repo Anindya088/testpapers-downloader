@@ -10,8 +10,43 @@ $papers = Get-ChildItem -Path "data\testpapersfree" -Recurse -Filter *.pdf | For
         $subject = $matches[2]
         $year = $matches[3]
         $type = $matches[4]
-        $school = $matches[5] -replace '_', ' ' -replace '([A-Z])', ' $1'
-        $school = (Get-Culture).TextInfo.ToTitleCase($school.Trim())
+        # Format school name properly
+        $schoolRaw = $matches[5]
+        
+        # Common school name mappings
+        $schoolMappings = @{
+            'acsjunior' = 'ACS Junior'
+            'acsprimary' = 'ACS Primary'
+            'acs' = 'ACS'
+            'rafflesgirls' = 'Raffles Girls'
+            'raffles' = 'Raffles'
+            'catholichigh' = 'Catholic High'
+            'catholic' = 'Catholic'
+            'methodistgirls' = 'Methodist Girls'
+            'methodist' = 'Methodist'
+            'marisstella' = 'Maris Stella'
+            'aitong' = 'Ai Tong'
+            'chij' = 'CHIJ'
+            'mahabodhi' = 'Maha Bodhi'
+            'nanhua' = 'Nan Hua'
+            'nanyang' = 'Nanyang'
+            'redswastika' = 'Red Swastika'
+            'rosyth' = 'Rosyth'
+            'stanthonys' = "St Anthony's"
+            'sthildas' = "St Hilda's"
+            'taonan' = 'Tao Nan'
+            'temasek' = 'Temasek'
+            'angmokio' = 'Ang Mo Kio'
+        }
+        
+        # Check if we have a mapping
+        if ($schoolMappings.ContainsKey($schoolRaw)) {
+            $school = $schoolMappings[$schoolRaw]
+        } else {
+            # Fallback: replace underscores and title case
+            $school = $schoolRaw -replace '_', ' '
+            $school = (Get-Culture).TextInfo.ToTitleCase($school)
+        }
         
         # Get relative path for web
         $relativePath = $_.FullName.Replace((Get-Location).Path + '\', '').Replace('\', '/')
