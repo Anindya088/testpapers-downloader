@@ -16,8 +16,13 @@ $papers = Get-ChildItem -Path $root -Directory | Where-Object { $_.Name -match '
     $meta
 }
 
-# Drop duplicates of the same paper (same level/subject/year/type/school)
+# Drop duplicates of the same paper (same level/subject/year/type/school), then identical files filed under different names
 $unique = $papers | Group-Object { Get-PaperKey $_ } | ForEach-Object { $_.Group | Select-Object -First 1 }
+$seenHash = @{}
+$unique = $unique | Where-Object {
+    $h = (Get-FileHash -Algorithm MD5 -LiteralPath (Join-Path $PSScriptRoot $_.path)).Hash
+    if ($seenHash.ContainsKey($h)) { Write-Warning "Identical file dropped: $($_.filename) == $($seenHash[$h])"; $false } else { $seenHash[$h] = $_.filename; $true }
+}
 
 $sortedPapers = $unique | Sort-Object @{Expression={$_.year}; Descending=$true}, subject, type, school
 
