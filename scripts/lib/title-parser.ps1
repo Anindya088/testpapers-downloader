@@ -112,6 +112,3 @@ function Parse-TestPaperTitle {
     # No pattern matched
     return $null
 }
-
-# Export function
-Export-ModuleMember -Function Parse-TestPaperTitle

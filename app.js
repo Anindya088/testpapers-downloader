@@ -37,7 +37,14 @@ async function loadPapers() {
     try {
         const response = await fetch('papers-catalog.json');
         const data = await response.json();
-        allPapers = data;
+        // Defensive: drop entries that point at the same paper
+        const seen = new Set();
+        allPapers = data.filter(p => {
+            const key = `${p.level}|${p.subject}|${p.year}|${p.type}|${p.school}`.toLowerCase();
+            if (seen.has(key)) return false;
+            seen.add(key);
+            return true;
+        });
         filteredPapers = [...allPapers];
         
         // Populate year filter

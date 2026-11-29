@@ -63,6 +63,3 @@ function Get-SchoolNameVariations {
     # Return unique variations only
     return $variations | Select-Object -Unique
 }
-
-# Export function
-Export-ModuleMember -Function Get-SchoolNameVariations

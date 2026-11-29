@@ -2,10 +2,13 @@
 cd C:\github-repos\testpapers-downloader
 
 # Get all PDFs and create catalog
-$papers = Get-ChildItem -Path "data\testpapersfree" -Recurse -Filter *.pdf | ForEach-Object {
+$root = (Resolve-Path "data\testpapersfree").Path
+# Only canonical <Level>_<Year> folders; stray copies (e.g. P3_2025_single_run) caused duplicate entries
+$papers = Get-ChildItem -Path $root -Directory | Where-Object { $_.Name -match '^P\d+_\d{4}$' } |
+    ForEach-Object { Get-ChildItem -Path $_.FullName -Filter *.pdf -File } | ForEach-Object {
     # Extract metadata from filename
     $filename = $_.Name
-    if ($filename -match "^P(\d+)_(\w+)_(\d+)_(\w+)_(.+)\.pdf$") {
+    if ($filename -match "^P(\d+)_(\w+)_(\d+)_(\w+?)_(?:-_)?(.+)\.pdf$") {
         $level = "P$($matches[1])"
         $subject = $matches[2]
         $year = $matches[3]
@@ -47,6 +50,18 @@ $papers = Get-ChildItem -Path "data\testpapersfree" -Recurse -Filter *.pdf | For
             $school = $schoolRaw -replace '_', ' '
             $school = (Get-Culture).TextInfo.ToTitleCase($school)
         }
+
+        # Collapse source-site typos/variants so the same school isn't listed twice
+        $schoolAliases = @{
+            'Methodis Girls Primary' = 'Methodist Girls'
+            'Methodist Girls Primary' = 'Methodist Girls'
+            'Methodist Girls Primaryr' = 'Methodist Girls'
+            'Methodist Primary' = 'Methodist Girls'
+            'Methodis Girls Paya Lebar' = 'Methodist Girls Paya Lebar'
+            'Maris Stella High' = 'Maris Stella'
+            'ACS Primary' = 'ACS'
+        }
+        if ($schoolAliases.ContainsKey($school)) { $school = $schoolAliases[$school] }
         
         # Get relative path for web
         $relativePath = $_.FullName.Replace((Get-Location).Path + '\', '').Replace('\', '/')
@@ -65,7 +80,7 @@ $papers = Get-ChildItem -Path "data\testpapersfree" -Recurse -Filter *.pdf | For
 }
 
 # Sort papers
-$sortedPapers = $papers | Sort-Object @{Expression={$_.year}; Descending=$true}, subject, type, school
+$sortedPapers = $papers | Sort-Object path -Unique | Sort-Object @{Expression={$_.year}; Descending=$true}, subject, type, school
 
 # Convert to JSON and save
 $sortedPapers | ConvertTo-Json -Depth 3 | Out-File -FilePath "papers-catalog.json" -Encoding UTF8

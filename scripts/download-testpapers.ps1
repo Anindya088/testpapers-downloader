@@ -131,6 +131,7 @@ foreach ($year in $years) {
                 
                 try {
                     $null = Invoke-WebRequest -Uri $url -Method Head -UseBasicParsing -ErrorAction Stop -TimeoutSec 5
+                    if ($validPdfs.Filename -contains $filename) { $found = $true; break }
                     $validPdfs += [PSCustomObject]@{
                         Title = $title
                         Filename = $filename

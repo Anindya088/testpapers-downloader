@@ -28,3 +28,6 @@ temp/
 # Personal notes
 notes.txt
 TODO.txt
+
+# Large Drive compilations (local only)
+data/gdrive/
