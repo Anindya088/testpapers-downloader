@@ -4,6 +4,16 @@
     "subject": "Chinese",
     "year": "2025",
     "type": "SA2",
+    "school": "ACS",
+    "filename": "P4_chinese_2025_SA2_-_ACS.pdf",
+    "path": "data/testpapersfree/P4_2025/P4_chinese_2025_SA2_-_ACS.pdf",
+    "sizeKB": 955.18
+  },
+  {
+    "level": "P4",
+    "subject": "Chinese",
+    "year": "2025",
+    "type": "SA2",
     "school": "Ai Tong",
     "filename": "P4_Chinese_2025_SA2_-_Ai_Tong.pdf",
     "path": "data/testpapersfree/P4_2025/P4_Chinese_2025_SA2_-_Ai_Tong.pdf",
@@ -174,6 +184,16 @@
     "subject": "Chinese",
     "year": "2025",
     "type": "WA1",
+    "school": "ACS",
+    "filename": "P4_chinese_2025_WA1_-_ACS.pdf",
+    "path": "data/testpapersfree/P4_2025/P4_chinese_2025_WA1_-_ACS.pdf",
+    "sizeKB": 331.61
+  },
+  {
+    "level": "P4",
+    "subject": "Chinese",
+    "year": "2025",
+    "type": "WA1",
     "school": "Anglo Chinese",
     "filename": "P4_Chinese_2025_WA1_-_Anglo_Chinese.pdf",
     "path": "data/testpapersfree/P4_2025/P4_Chinese_2025_WA1_-_Anglo_Chinese.pdf",
@@ -274,6 +294,16 @@
     "subject": "Chinese",
     "year": "2025",
     "type": "WA2",
+    "school": "ACS",
+    "filename": "P4_chinese_2025_WA2_-_ACS.pdf",
+    "path": "data/testpapersfree/P4_2025/P4_chinese_2025_WA2_-_ACS.pdf",
+    "sizeKB": 331.52
+  },
+  {
+    "level": "P4",
+    "subject": "Chinese",
+    "year": "2025",
+    "type": "WA2",
     "school": "Ai Tong",
     "filename": "P4_Chinese_2025_WA2_-_Ai_Tong.pdf",
     "path": "data/testpapersfree/P4_2025/P4_Chinese_2025_WA2_-_Ai_Tong.pdf",
@@ -308,6 +338,26 @@
     "filename": "P4_Chinese_2025_WA2_-_Methodist_Girls.pdf",
     "path": "data/testpapersfree/P4_2025/P4_Chinese_2025_WA2_-_Methodist_Girls.pdf",
     "sizeKB": 196.92
+  },
+  {
+    "level": "P4",
+    "subject": "Chinese",
+    "year": "2025",
+    "type": "WA2",
+    "school": "Methodist Girls Paya Lebar",
+    "filename": "P4_chinese_2025_WA2_-_Methodist_Girls_Paya_Lebar.pdf",
+    "path": "data/testpapersfree/P4_2025/P4_chinese_2025_WA2_-_Methodist_Girls_Paya_Lebar.pdf",
+    "sizeKB": 250.01
+  },
+  {
+    "level": "P4",
+    "subject": "Chinese",
+    "year": "2025",
+    "type": "WA2",
+    "school": "Nan Chiau",
+    "filename": "P4_chinese_2025_WA2_-_Nan_Chiau.pdf",
+    "path": "data/testpapersfree/P4_2025/P4_chinese_2025_WA2_-_Nan_Chiau.pdf",
+    "sizeKB": 346.66
   },
   {
     "level": "P4",
@@ -504,6 +554,16 @@
     "subject": "English",
     "year": "2025",
     "type": "SA2",
+    "school": "CHIJ St. Nicholas",
+    "filename": "P4_english_2025_SA2_-_CHIJ_St._Nicholas.pdf",
+    "path": "data/testpapersfree/P4_2025/P4_english_2025_SA2_-_CHIJ_St._Nicholas.pdf",
+    "sizeKB": 2002.09
+  },
+  {
+    "level": "P4",
+    "subject": "English",
+    "year": "2025",
+    "type": "SA2",
     "school": "Henry Park",
     "filename": "P4_English_2025_SA2_-_Henry_Park.pdf",
     "path": "data/testpapersfree/P4_2025/P4_English_2025_SA2_-_Henry_Park.pdf",
@@ -634,6 +694,16 @@
     "subject": "English",
     "year": "2025",
     "type": "WA1",
+    "school": "ACS",
+    "filename": "P4_english_2025_WA1_-_ACS.pdf",
+    "path": "data/testpapersfree/P4_2025/P4_english_2025_WA1_-_ACS.pdf",
+    "sizeKB": 1431.2
+  },
+  {
+    "level": "P4",
+    "subject": "English",
+    "year": "2025",
+    "type": "WA1",
     "school": "Anglo Chinese",
     "filename": "P4_English_2025_WA1_-_Anglo_Chinese.pdf",
     "path": "data/testpapersfree/P4_2025/P4_English_2025_WA1_-_Anglo_Chinese.pdf",
@@ -738,6 +808,16 @@
     "filename": "P4_English_2025_WA1_-_Tao_Nan.pdf",
     "path": "data/testpapersfree/P4_2025/P4_English_2025_WA1_-_Tao_Nan.pdf",
     "sizeKB": 203.33
+  },
+  {
+    "level": "P4",
+    "subject": "English",
+    "year": "2025",
+    "type": "WA2",
+    "school": "ACS",
+    "filename": "P4_english_2025_WA2_-_ACS.pdf",
+    "path": "data/testpapersfree/P4_2025/P4_english_2025_WA2_-_ACS.pdf",
+    "sizeKB": 1325.29
   },
   {
     "level": "P4",
@@ -934,6 +1014,16 @@
     "subject": "English",
     "year": "2025",
     "type": "WA3",
+    "school": "St Hildas",
+    "filename": "P4_english_2025_WA3_-_St_Hildas.pdf",
+    "path": "data/testpapersfree/P4_2025/P4_english_2025_WA3_-_St_Hildas.pdf",
+    "sizeKB": 156.25
+  },
+  {
+    "level": "P4",
+    "subject": "English",
+    "year": "2025",
+    "type": "WA3",
     "school": "Tao Nan",
     "filename": "P4_English_2025_WA3_-_Tao_Nan.pdf",
     "path": "data/testpapersfree/P4_2025/P4_English_2025_WA3_-_Tao_Nan.pdf",
@@ -978,6 +1068,16 @@
     "filename": "P4_Maths_2025_SA2_-_CHIJ.pdf",
     "path": "data/testpapersfree/P4_2025/P4_Maths_2025_SA2_-_CHIJ.pdf",
     "sizeKB": 480.6
+  },
+  {
+    "level": "P4",
+    "subject": "Maths",
+    "year": "2025",
+    "type": "SA2",
+    "school": "CHIJ St. Nicholas",
+    "filename": "P4_maths_2025_SA2_-_CHIJ_St._Nicholas.pdf",
+    "path": "data/testpapersfree/P4_2025/P4_maths_2025_SA2_-_CHIJ_St._Nicholas.pdf",
+    "sizeKB": 2329.38
   },
   {
     "level": "P4",
@@ -1254,6 +1354,16 @@
     "subject": "Maths",
     "year": "2025",
     "type": "WA2",
+    "school": "ACS",
+    "filename": "P4_maths_2025_WA2_-_ACS.pdf",
+    "path": "data/testpapersfree/P4_2025/P4_maths_2025_WA2_-_ACS.pdf",
+    "sizeKB": 655.76
+  },
+  {
+    "level": "P4",
+    "subject": "Maths",
+    "year": "2025",
+    "type": "WA2",
     "school": "Ai Tong",
     "filename": "P4_Maths_2025_WA2_-_Ai_Tong.pdf",
     "path": "data/testpapersfree/P4_2025/P4_Maths_2025_WA2_-_Ai_Tong.pdf",
@@ -1404,6 +1514,16 @@
     "subject": "Maths",
     "year": "2025",
     "type": "WA3",
+    "school": "ACS",
+    "filename": "P4_maths_2025_WA3_-_ACS.pdf",
+    "path": "data/testpapersfree/P4_2025/P4_maths_2025_WA3_-_ACS.pdf",
+    "sizeKB": 323.7
+  },
+  {
+    "level": "P4",
+    "subject": "Maths",
+    "year": "2025",
+    "type": "WA3",
     "school": "Ai Tong",
     "filename": "P4_Maths_2025_WA3_-_Ai_Tong.pdf",
     "path": "data/testpapersfree/P4_2025/P4_Maths_2025_WA3_-_Ai_Tong.pdf",
@@ -1464,6 +1584,16 @@
     "subject": "Science",
     "year": "2025",
     "type": "SA2",
+    "school": "ACS",
+    "filename": "P4_science_2025_SA2_-_ACS.pdf",
+    "path": "data/testpapersfree/P4_2025/P4_science_2025_SA2_-_ACS.pdf",
+    "sizeKB": 2357.08
+  },
+  {
+    "level": "P4",
+    "subject": "Science",
+    "year": "2025",
+    "type": "SA2",
     "school": "Ai Tong",
     "filename": "P4_Science_2025_SA2_-_Ai_Tong.pdf",
     "path": "data/testpapersfree/P4_2025/P4_Science_2025_SA2_-_Ai_Tong.pdf",
@@ -1498,6 +1628,16 @@
     "filename": "P4_Science_2025_SA2_-_CHIJ.pdf",
     "path": "data/testpapersfree/P4_2025/P4_Science_2025_SA2_-_CHIJ.pdf",
     "sizeKB": 690.53
+  },
+  {
+    "level": "P4",
+    "subject": "Science",
+    "year": "2025",
+    "type": "SA2",
+    "school": "CHIJ St. Nicholas",
+    "filename": "P4_science_2025_SA2_-_CHIJ_St._Nicholas.pdf",
+    "path": "data/testpapersfree/P4_2025/P4_science_2025_SA2_-_CHIJ_St._Nicholas.pdf",
+    "sizeKB": 2622.41
   },
   {
     "level": "P4",
@@ -1638,6 +1778,16 @@
     "filename": "P4_Science_2025_WA1_-_ACS_Primary.pdf",
     "path": "data/testpapersfree/P4_2025/P4_Science_2025_WA1_-_ACS_Primary.pdf",
     "sizeKB": 150.0
+  },
+  {
+    "level": "P4",
+    "subject": "Science",
+    "year": "2025",
+    "type": "WA1",
+    "school": "ACS Junior",
+    "filename": "P4_science_2025_WA1_-_ACS_Junior.pdf",
+    "path": "data/testpapersfree/P4_2025/P4_science_2025_WA1_-_ACS_Junior.pdf",
+    "sizeKB": 706.62
   },
   {
     "level": "P4",
@@ -1794,6 +1944,16 @@
     "subject": "Science",
     "year": "2025",
     "type": "WA2",
+    "school": "Methodist Girls Paya Lebar",
+    "filename": "P4_science_2025_WA2_-_Methodist_Girls_Paya_Lebar.pdf",
+    "path": "data/testpapersfree/P4_2025/P4_science_2025_WA2_-_Methodist_Girls_Paya_Lebar.pdf",
+    "sizeKB": 154.25
+  },
+  {
+    "level": "P4",
+    "subject": "Science",
+    "year": "2025",
+    "type": "WA2",
     "school": "Nan Chiau",
     "filename": "P4_Science_2025_WA2_-_Nan_Chiau.pdf",
     "path": "data/testpapersfree/P4_2025/P4_Science_2025_WA2_-_Nan_Chiau.pdf",
@@ -1921,6 +2081,146 @@
   },
   {
     "level": "P4",
+    "subject": "Chinese",
+    "year": "2024",
+    "type": "SA2",
+    "school": "ACS",
+    "filename": "P4_chinese_2024_SA2_-_ACS.pdf",
+    "path": "data/testpapersfree/P4_2024/P4_chinese_2024_SA2_-_ACS.pdf",
+    "sizeKB": 506.12
+  },
+  {
+    "level": "P4",
+    "subject": "Chinese",
+    "year": "2024",
+    "type": "SA2",
+    "school": "Henry Park",
+    "filename": "P4_chinese_2024_SA2_-_Henry_Park.pdf",
+    "path": "data/testpapersfree/P4_2024/P4_chinese_2024_SA2_-_Henry_Park.pdf",
+    "sizeKB": 542.76
+  },
+  {
+    "level": "P4",
+    "subject": "Chinese",
+    "year": "2024",
+    "type": "SA2",
+    "school": "MGS Paya Lebar",
+    "filename": "P4_chinese_2024_SA2_-_MGS_Paya_Lebar.pdf",
+    "path": "data/testpapersfree/P4_2024/P4_chinese_2024_SA2_-_MGS_Paya_Lebar.pdf",
+    "sizeKB": 457.66
+  },
+  {
+    "level": "P4",
+    "subject": "Chinese",
+    "year": "2024",
+    "type": "SA2",
+    "school": "Raffles Girls",
+    "filename": "P4_chinese_2024_SA2_-_Raffles_Girls.pdf",
+    "path": "data/testpapersfree/P4_2024/P4_chinese_2024_SA2_-_Raffles_Girls.pdf",
+    "sizeKB": 622.43
+  },
+  {
+    "level": "P4",
+    "subject": "Chinese",
+    "year": "2024",
+    "type": "SA2",
+    "school": "Rosyth",
+    "filename": "P4_chinese_2024_SA2_-_Rosyth.pdf",
+    "path": "data/testpapersfree/P4_2024/P4_chinese_2024_SA2_-_Rosyth.pdf",
+    "sizeKB": 454.62
+  },
+  {
+    "level": "P4",
+    "subject": "Chinese",
+    "year": "2024",
+    "type": "SA2",
+    "school": "Singapore Chinese Girls",
+    "filename": "P4_chinese_2024_SA2_-_Singapore_Chinese_Girls.pdf",
+    "path": "data/testpapersfree/P4_2024/P4_chinese_2024_SA2_-_Singapore_Chinese_Girls.pdf",
+    "sizeKB": 622.53
+  },
+  {
+    "level": "P4",
+    "subject": "Chinese",
+    "year": "2024",
+    "type": "SA2",
+    "school": "St Joseph",
+    "filename": "P4_chinese_2024_SA2_-_St_Joseph.pdf",
+    "path": "data/testpapersfree/P4_2024/P4_chinese_2024_SA2_-_St_Joseph.pdf",
+    "sizeKB": 533.44
+  },
+  {
+    "level": "P4",
+    "subject": "Chinese",
+    "year": "2024",
+    "type": "WA1",
+    "school": "ACS",
+    "filename": "P4_chinese_2024_WA1_-_ACS.pdf",
+    "path": "data/testpapersfree/P4_2024/P4_chinese_2024_WA1_-_ACS.pdf",
+    "sizeKB": 457.93
+  },
+  {
+    "level": "P4",
+    "subject": "Chinese",
+    "year": "2024",
+    "type": "WA1",
+    "school": "Methodist Girls",
+    "filename": "P4_chinese_2024_WA1_-_Methodist_Girls.pdf",
+    "path": "data/testpapersfree/P4_2024/P4_chinese_2024_WA1_-_Methodist_Girls.pdf",
+    "sizeKB": 210.07
+  },
+  {
+    "level": "P4",
+    "subject": "Chinese",
+    "year": "2024",
+    "type": "WA1",
+    "school": "Singapore Chinese Girls",
+    "filename": "P4_chinese_2024_WA1_-_Singapore_Chinese_Girls.pdf",
+    "path": "data/testpapersfree/P4_2024/P4_chinese_2024_WA1_-_Singapore_Chinese_Girls.pdf",
+    "sizeKB": 234.49
+  },
+  {
+    "level": "P4",
+    "subject": "Chinese",
+    "year": "2024",
+    "type": "WA2",
+    "school": "Methodist Girls",
+    "filename": "P4_chinese_2024_WA2_-_Methodist_Girls.pdf",
+    "path": "data/testpapersfree/P4_2024/P4_chinese_2024_WA2_-_Methodist_Girls.pdf",
+    "sizeKB": 400.19
+  },
+  {
+    "level": "P4",
+    "subject": "Chinese",
+    "year": "2024",
+    "type": "WA2",
+    "school": "Raffles Girls",
+    "filename": "P4_chinese_2024_WA2_-_Raffles_Girls.pdf",
+    "path": "data/testpapersfree/P4_2024/P4_chinese_2024_WA2_-_Raffles_Girls.pdf",
+    "sizeKB": 207.04
+  },
+  {
+    "level": "P4",
+    "subject": "Chinese",
+    "year": "2024",
+    "type": "WA2",
+    "school": "Singapore Chinese Girls",
+    "filename": "P4_chinese_2024_WA2_-_Singapore_Chinese_Girls.pdf",
+    "path": "data/testpapersfree/P4_2024/P4_chinese_2024_WA2_-_Singapore_Chinese_Girls.pdf",
+    "sizeKB": 536.38
+  },
+  {
+    "level": "P4",
+    "subject": "English",
+    "year": "2024",
+    "type": "SA2",
+    "school": "ACS",
+    "filename": "P4_english_2024_SA2_-_ACS.pdf",
+    "path": "data/testpapersfree/P4_2024/P4_english_2024_SA2_-_ACS.pdf",
+    "sizeKB": 691.07
+  },
+  {
+    "level": "P4",
     "subject": "English",
     "year": "2024",
     "type": "SA2",
@@ -1988,6 +2288,16 @@
     "filename": "P4_English_2024_SA2_-_Methodist_Girls_Paya_Lebar.pdf",
     "path": "data/testpapersfree/P4_2024/P4_English_2024_SA2_-_Methodist_Girls_Paya_Lebar.pdf",
     "sizeKB": 238.94
+  },
+  {
+    "level": "P4",
+    "subject": "English",
+    "year": "2024",
+    "type": "SA2",
+    "school": "MGS Paya Lebar",
+    "filename": "P4_english_2024_SA2_-_MGS_Paya_Lebar.pdf",
+    "path": "data/testpapersfree/P4_2024/P4_english_2024_SA2_-_MGS_Paya_Lebar.pdf",
+    "sizeKB": 502.95
   },
   {
     "level": "P4",
@@ -2094,6 +2404,16 @@
     "subject": "English",
     "year": "2024",
     "type": "SA2",
+    "school": "St Joseph",
+    "filename": "P4_english_2024_SA2_-_St_Joseph.pdf",
+    "path": "data/testpapersfree/P4_2024/P4_english_2024_SA2_-_St_Joseph.pdf",
+    "sizeKB": 718.38
+  },
+  {
+    "level": "P4",
+    "subject": "English",
+    "year": "2024",
+    "type": "SA2",
     "school": "St Joseph's",
     "filename": "P4_English_2024_SA2_-_St_Joseph's.pdf",
     "path": "data/testpapersfree/P4_2024/P4_English_2024_SA2_-_St_Joseph's.pdf",
@@ -2108,6 +2428,16 @@
     "filename": "P4_English_2024_SA2_-_Tao_Nan.pdf",
     "path": "data/testpapersfree/P4_2024/P4_English_2024_SA2_-_Tao_Nan.pdf",
     "sizeKB": 245.87
+  },
+  {
+    "level": "P4",
+    "subject": "English",
+    "year": "2024",
+    "type": "WA1",
+    "school": "ACS",
+    "filename": "P4_english_2024_WA1_-_ACS.pdf",
+    "path": "data/testpapersfree/P4_2024/P4_english_2024_WA1_-_ACS.pdf",
+    "sizeKB": 473.86
   },
   {
     "level": "P4",
@@ -2314,10 +2644,30 @@
     "subject": "English",
     "year": "2024",
     "type": "WA2",
+    "school": "St Joseph",
+    "filename": "P4_english_2024_WA2_-_St_Joseph.pdf",
+    "path": "data/testpapersfree/P4_2024/P4_english_2024_WA2_-_St_Joseph.pdf",
+    "sizeKB": 450.44
+  },
+  {
+    "level": "P4",
+    "subject": "English",
+    "year": "2024",
+    "type": "WA2",
     "school": "Tao Nan",
     "filename": "P4_English_2024_WA2_-_Tao_Nan.pdf",
     "path": "data/testpapersfree/P4_2024/P4_English_2024_WA2_-_Tao_Nan.pdf",
     "sizeKB": 284.45
+  },
+  {
+    "level": "P4",
+    "subject": "English",
+    "year": "2024",
+    "type": "WA3",
+    "school": "ACS",
+    "filename": "P4_english_2024_WA3_-_ACS.pdf",
+    "path": "data/testpapersfree/P4_2024/P4_english_2024_WA3_-_ACS.pdf",
+    "sizeKB": 351.0
   },
   {
     "level": "P4",
@@ -2348,6 +2698,276 @@
     "filename": "P4_English_2024_WA3_-_Tao_Nan.pdf",
     "path": "data/testpapersfree/P4_2024/P4_English_2024_WA3_-_Tao_Nan.pdf",
     "sizeKB": 321.02
+  },
+  {
+    "level": "P4",
+    "subject": "Maths",
+    "year": "2024",
+    "type": "SA2",
+    "school": "ACS",
+    "filename": "P4_maths_2024_SA2_-_ACS.pdf",
+    "path": "data/testpapersfree/P4_2024/P4_maths_2024_SA2_-_ACS.pdf",
+    "sizeKB": 794.14
+  },
+  {
+    "level": "P4",
+    "subject": "Maths",
+    "year": "2024",
+    "type": "SA2",
+    "school": "Ai Tong",
+    "filename": "P4_maths_2024_SA2_-_Ai_Tong.pdf",
+    "path": "data/testpapersfree/P4_2024/P4_maths_2024_SA2_-_Ai_Tong.pdf",
+    "sizeKB": 569.28
+  },
+  {
+    "level": "P4",
+    "subject": "Maths",
+    "year": "2024",
+    "type": "SA2",
+    "school": "Henry Park",
+    "filename": "P4_maths_2024_SA2_-_Henry_Park.pdf",
+    "path": "data/testpapersfree/P4_2024/P4_maths_2024_SA2_-_Henry_Park.pdf",
+    "sizeKB": 807.75
+  },
+  {
+    "level": "P4",
+    "subject": "Maths",
+    "year": "2024",
+    "type": "SA2",
+    "school": "Maha Bodhi",
+    "filename": "P4_maths_2024_SA2_-_Maha_Bodhi.pdf",
+    "path": "data/testpapersfree/P4_2024/P4_maths_2024_SA2_-_Maha_Bodhi.pdf",
+    "sizeKB": 506.87
+  },
+  {
+    "level": "P4",
+    "subject": "Maths",
+    "year": "2024",
+    "type": "SA2",
+    "school": "Methodist Girls",
+    "filename": "P4_maths_2024_SA2_-_Methodist_Girls.pdf",
+    "path": "data/testpapersfree/P4_2024/P4_maths_2024_SA2_-_Methodist_Girls.pdf",
+    "sizeKB": 714.09
+  },
+  {
+    "level": "P4",
+    "subject": "Maths",
+    "year": "2024",
+    "type": "SA2",
+    "school": "MGS Paya Lebar",
+    "filename": "P4_maths_2024_SA2_-_MGS_Paya_Lebar.pdf",
+    "path": "data/testpapersfree/P4_2024/P4_maths_2024_SA2_-_MGS_Paya_Lebar.pdf",
+    "sizeKB": 931.96
+  },
+  {
+    "level": "P4",
+    "subject": "Maths",
+    "year": "2024",
+    "type": "SA2",
+    "school": "Nan Hua",
+    "filename": "P4_maths_2024_SA2_-_Nan_Hua.pdf",
+    "path": "data/testpapersfree/P4_2024/P4_maths_2024_SA2_-_Nan_Hua.pdf",
+    "sizeKB": 1100.54
+  },
+  {
+    "level": "P4",
+    "subject": "Maths",
+    "year": "2024",
+    "type": "SA2",
+    "school": "Nanyang",
+    "filename": "P4_maths_2024_SA2_-_Nanyang.pdf",
+    "path": "data/testpapersfree/P4_2024/P4_maths_2024_SA2_-_Nanyang.pdf",
+    "sizeKB": 4172.48
+  },
+  {
+    "level": "P4",
+    "subject": "Maths",
+    "year": "2024",
+    "type": "SA2",
+    "school": "Raffles Girls",
+    "filename": "P4_maths_2024_SA2_-_Raffles_Girls.pdf",
+    "path": "data/testpapersfree/P4_2024/P4_maths_2024_SA2_-_Raffles_Girls.pdf",
+    "sizeKB": 615.34
+  },
+  {
+    "level": "P4",
+    "subject": "Maths",
+    "year": "2024",
+    "type": "SA2",
+    "school": "Rosyth",
+    "filename": "P4_maths_2024_SA2_-_Rosyth.pdf",
+    "path": "data/testpapersfree/P4_2024/P4_maths_2024_SA2_-_Rosyth.pdf",
+    "sizeKB": 970.67
+  },
+  {
+    "level": "P4",
+    "subject": "Maths",
+    "year": "2024",
+    "type": "SA2",
+    "school": "Singapore Chinese Girls",
+    "filename": "P4_maths_2024_SA2_-_Singapore_Chinese_Girls.pdf",
+    "path": "data/testpapersfree/P4_2024/P4_maths_2024_SA2_-_Singapore_Chinese_Girls.pdf",
+    "sizeKB": 804.65
+  },
+  {
+    "level": "P4",
+    "subject": "Maths",
+    "year": "2024",
+    "type": "SA2",
+    "school": "St Hildas",
+    "filename": "P4_maths_2024_SA2_-_St_Hildas.pdf",
+    "path": "data/testpapersfree/P4_2024/P4_maths_2024_SA2_-_St_Hildas.pdf",
+    "sizeKB": 742.5
+  },
+  {
+    "level": "P4",
+    "subject": "Maths",
+    "year": "2024",
+    "type": "SA2",
+    "school": "St Joseph",
+    "filename": "P4_maths_2024_SA2_-_St_Joseph.pdf",
+    "path": "data/testpapersfree/P4_2024/P4_maths_2024_SA2_-_St_Joseph.pdf",
+    "sizeKB": 594.05
+  },
+  {
+    "level": "P4",
+    "subject": "Maths",
+    "year": "2024",
+    "type": "SA2",
+    "school": "Tao Nan",
+    "filename": "P4_maths_2024_SA2_-_Tao_Nan.pdf",
+    "path": "data/testpapersfree/P4_2024/P4_maths_2024_SA2_-_Tao_Nan.pdf",
+    "sizeKB": 653.57
+  },
+  {
+    "level": "P4",
+    "subject": "Maths",
+    "year": "2024",
+    "type": "WA1",
+    "school": "Catholic High",
+    "filename": "P4_maths_2024_WA1_-_Catholic_High.pdf",
+    "path": "data/testpapersfree/P4_2024/P4_maths_2024_WA1_-_Catholic_High.pdf",
+    "sizeKB": 191.19
+  },
+  {
+    "level": "P4",
+    "subject": "Maths",
+    "year": "2024",
+    "type": "WA1",
+    "school": "Henry Park",
+    "filename": "P4_maths_2024_WA1_-_Henry_Park.pdf",
+    "path": "data/testpapersfree/P4_2024/P4_maths_2024_WA1_-_Henry_Park.pdf",
+    "sizeKB": 296.85
+  },
+  {
+    "level": "P4",
+    "subject": "Maths",
+    "year": "2024",
+    "type": "WA1",
+    "school": "Maha Bodhi",
+    "filename": "P4_maths_2024_WA1_-_Maha_Bodhi.pdf",
+    "path": "data/testpapersfree/P4_2024/P4_maths_2024_WA1_-_Maha_Bodhi.pdf",
+    "sizeKB": 280.91
+  },
+  {
+    "level": "P4",
+    "subject": "Maths",
+    "year": "2024",
+    "type": "WA1",
+    "school": "Methodist Girls",
+    "filename": "P4_maths_2024_WA1_-_Methodist_Girls.pdf",
+    "path": "data/testpapersfree/P4_2024/P4_maths_2024_WA1_-_Methodist_Girls.pdf",
+    "sizeKB": 236.39
+  },
+  {
+    "level": "P4",
+    "subject": "Maths",
+    "year": "2024",
+    "type": "WA1",
+    "school": "Raffles Girls",
+    "filename": "P4_maths_2024_WA1_-_Raffles_Girls.pdf",
+    "path": "data/testpapersfree/P4_2024/P4_maths_2024_WA1_-_Raffles_Girls.pdf",
+    "sizeKB": 244.65
+  },
+  {
+    "level": "P4",
+    "subject": "Maths",
+    "year": "2024",
+    "type": "WA1",
+    "school": "St Joseph",
+    "filename": "P4_maths_2024_WA1_-_St_Joseph.pdf",
+    "path": "data/testpapersfree/P4_2024/P4_maths_2024_WA1_-_St_Joseph.pdf",
+    "sizeKB": 261.0
+  },
+  {
+    "level": "P4",
+    "subject": "Maths",
+    "year": "2024",
+    "type": "WA2",
+    "school": "Maha Bodhi",
+    "filename": "P4_maths_2024_WA2_-_Maha_Bodhi.pdf",
+    "path": "data/testpapersfree/P4_2024/P4_maths_2024_WA2_-_Maha_Bodhi.pdf",
+    "sizeKB": 195.14
+  },
+  {
+    "level": "P4",
+    "subject": "Maths",
+    "year": "2024",
+    "type": "WA2",
+    "school": "Methodist Girls",
+    "filename": "P4_maths_2024_WA2_-_Methodist_Girls.pdf",
+    "path": "data/testpapersfree/P4_2024/P4_maths_2024_WA2_-_Methodist_Girls.pdf",
+    "sizeKB": 361.09
+  },
+  {
+    "level": "P4",
+    "subject": "Maths",
+    "year": "2024",
+    "type": "WA2",
+    "school": "Raffles Girls",
+    "filename": "P4_maths_2024_WA2_-_Raffles_Girls.pdf",
+    "path": "data/testpapersfree/P4_2024/P4_maths_2024_WA2_-_Raffles_Girls.pdf",
+    "sizeKB": 211.09
+  },
+  {
+    "level": "P4",
+    "subject": "Maths",
+    "year": "2024",
+    "type": "WA2",
+    "school": "Rosyth",
+    "filename": "P4_maths_2024_WA2_-_Rosyth.pdf",
+    "path": "data/testpapersfree/P4_2024/P4_maths_2024_WA2_-_Rosyth.pdf",
+    "sizeKB": 983.0
+  },
+  {
+    "level": "P4",
+    "subject": "Maths",
+    "year": "2024",
+    "type": "WA3",
+    "school": "Catholic High",
+    "filename": "P4_maths_2024_WA3_-_Catholic_High.pdf",
+    "path": "data/testpapersfree/P4_2024/P4_maths_2024_WA3_-_Catholic_High.pdf",
+    "sizeKB": 199.98
+  },
+  {
+    "level": "P4",
+    "subject": "Maths",
+    "year": "2024",
+    "type": "WA3",
+    "school": "Methodist Girls",
+    "filename": "P4_maths_2024_WA3_-_Methodist_Girls.pdf",
+    "path": "data/testpapersfree/P4_2024/P4_maths_2024_WA3_-_Methodist_Girls.pdf",
+    "sizeKB": 233.3
+  },
+  {
+    "level": "P4",
+    "subject": "Science",
+    "year": "2024",
+    "type": "SA2",
+    "school": "ACS",
+    "filename": "P4_science_2024_SA2_-_ACS.pdf",
+    "path": "data/testpapersfree/P4_2024/P4_science_2024_SA2_-_ACS.pdf",
+    "sizeKB": 1474.52
   },
   {
     "level": "P4",
@@ -2504,6 +3124,16 @@
     "subject": "Science",
     "year": "2024",
     "type": "SA2",
+    "school": "St Joseph",
+    "filename": "P4_science_2024_SA2_-_St_Joseph.pdf",
+    "path": "data/testpapersfree/P4_2024/P4_science_2024_SA2_-_St_Joseph.pdf",
+    "sizeKB": 1847.44
+  },
+  {
+    "level": "P4",
+    "subject": "Science",
+    "year": "2024",
+    "type": "SA2",
     "school": "St Joseph's",
     "filename": "P4_Science_2024_SA2_-_St_Joseph's.pdf",
     "path": "data/testpapersfree/P4_2024/P4_Science_2024_SA2_-_St_Joseph's.pdf",
@@ -2518,6 +3148,16 @@
     "filename": "P4_Science_2024_SA2_-_Tao_Nan.pdf",
     "path": "data/testpapersfree/P4_2024/P4_Science_2024_SA2_-_Tao_Nan.pdf",
     "sizeKB": 539.2
+  },
+  {
+    "level": "P4",
+    "subject": "Science",
+    "year": "2024",
+    "type": "WA1",
+    "school": "ACS",
+    "filename": "P4_science_2024_WA1_-_ACS.pdf",
+    "path": "data/testpapersfree/P4_2024/P4_science_2024_WA1_-_ACS.pdf",
+    "sizeKB": 291.83
   },
   {
     "level": "P4",
@@ -2634,6 +3274,16 @@
     "subject": "Science",
     "year": "2024",
     "type": "WA2",
+    "school": "ACS",
+    "filename": "P4_science_2024_WA2_-_ACS.pdf",
+    "path": "data/testpapersfree/P4_2024/P4_science_2024_WA2_-_ACS.pdf",
+    "sizeKB": 327.14
+  },
+  {
+    "level": "P4",
+    "subject": "Science",
+    "year": "2024",
+    "type": "WA2",
     "school": "Ai Tong",
     "filename": "P4_Science_2024_WA2_-_Ai_Tong.pdf",
     "path": "data/testpapersfree/P4_2024/P4_Science_2024_WA2_-_Ai_Tong.pdf",
@@ -2658,6 +3308,16 @@
     "filename": "P4_Science_2024_WA2_-_Henry_Park.pdf",
     "path": "data/testpapersfree/P4_2024/P4_Science_2024_WA2_-_Henry_Park.pdf",
     "sizeKB": 159.63
+  },
+  {
+    "level": "P4",
+    "subject": "Science",
+    "year": "2024",
+    "type": "WA2",
+    "school": "Methodist Girls",
+    "filename": "P4_science_2024_WA2_-_Methodist_Girls.pdf",
+    "path": "data/testpapersfree/P4_2024/P4_science_2024_WA2_-_Methodist_Girls.pdf",
+    "sizeKB": 439.85
   },
   {
     "level": "P4",
@@ -2724,6 +3384,16 @@
     "subject": "Science",
     "year": "2024",
     "type": "WA3",
+    "school": "ACS",
+    "filename": "P4_science_2024_WA3_-_ACS.pdf",
+    "path": "data/testpapersfree/P4_2024/P4_science_2024_WA3_-_ACS.pdf",
+    "sizeKB": 336.96
+  },
+  {
+    "level": "P4",
+    "subject": "Science",
+    "year": "2024",
+    "type": "WA3",
     "school": "Ai Tong",
     "filename": "P4_Science_2024_WA3_-_Ai_Tong.pdf",
     "path": "data/testpapersfree/P4_2024/P4_Science_2024_WA3_-_Ai_Tong.pdf",
@@ -2738,6 +3408,16 @@
     "filename": "P4_Science_2024_WA3_-_Anglo_Chinese.pdf",
     "path": "data/testpapersfree/P4_2024/P4_Science_2024_WA3_-_Anglo_Chinese.pdf",
     "sizeKB": 119.64
+  },
+  {
+    "level": "P4",
+    "subject": "Science",
+    "year": "2024",
+    "type": "WA3",
+    "school": "Methodist Girls",
+    "filename": "P4_science_2024_WA3_-_Methodist_Girls.pdf",
+    "path": "data/testpapersfree/P4_2024/P4_science_2024_WA3_-_Methodist_Girls.pdf",
+    "sizeKB": 433.96
   },
   {
     "level": "P4",
@@ -2884,6 +3564,16 @@
     "subject": "Chinese",
     "year": "2023",
     "type": "SA2",
+    "school": "Plmgs",
+    "filename": "P4_chinese_2023_SA2_-_Plmgs.pdf",
+    "path": "data/testpapersfree/P4_2023/P4_chinese_2023_SA2_-_Plmgs.pdf",
+    "sizeKB": 1008.03
+  },
+  {
+    "level": "P4",
+    "subject": "Chinese",
+    "year": "2023",
+    "type": "SA2",
     "school": "Red Swastika",
     "filename": "P4_Chinese_2023_SA2_-_Red_Swastika.pdf",
     "path": "data/testpapersfree/P4_2023/P4_Chinese_2023_SA2_-_Red_Swastika.pdf",
@@ -2964,6 +3654,16 @@
     "subject": "Chinese",
     "year": "2023",
     "type": "WA1",
+    "school": "Plmgs",
+    "filename": "P4_chinese_2023_WA1_-_Plmgs.pdf",
+    "path": "data/testpapersfree/P4_2023/P4_chinese_2023_WA1_-_Plmgs.pdf",
+    "sizeKB": 953.42
+  },
+  {
+    "level": "P4",
+    "subject": "Chinese",
+    "year": "2023",
+    "type": "WA1",
     "school": "Raffles Girls",
     "filename": "P4_Chinese_2023_WA1_-_Raffles_Girls.pdf",
     "path": "data/testpapersfree/P4_2023/P4_Chinese_2023_WA1_-_Raffles_Girls.pdf",
@@ -3034,6 +3734,16 @@
     "subject": "English",
     "year": "2023",
     "type": "SA2",
+    "school": "Acsj",
+    "filename": "P4_english_2023_SA2_-_Acsj.pdf",
+    "path": "data/testpapersfree/P4_2023/P4_english_2023_SA2_-_Acsj.pdf",
+    "sizeKB": 1490.88
+  },
+  {
+    "level": "P4",
+    "subject": "English",
+    "year": "2023",
+    "type": "SA2",
     "school": "Anglo Chinese",
     "filename": "P4_English_2023_SA2_-_Anglo_Chinese.pdf",
     "path": "data/testpapersfree/P4_2023/P4_English_2023_SA2_-_Anglo_Chinese.pdf",
@@ -3058,6 +3768,16 @@
     "filename": "P4_English_2023_SA2_-_CHIJ.pdf",
     "path": "data/testpapersfree/P4_2023/P4_English_2023_SA2_-_CHIJ.pdf",
     "sizeKB": 602.91
+  },
+  {
+    "level": "P4",
+    "subject": "English",
+    "year": "2023",
+    "type": "SA2",
+    "school": "CHIJ St. Nicholas",
+    "filename": "P4_english_2023_SA2_-_CHIJ_St._Nicholas.pdf",
+    "path": "data/testpapersfree/P4_2023/P4_english_2023_SA2_-_CHIJ_St._Nicholas.pdf",
+    "sizeKB": 1730.6
   },
   {
     "level": "P4",
@@ -3138,6 +3858,16 @@
     "filename": "P4_English_2023_SA2_-_Pei_Hwa.pdf",
     "path": "data/testpapersfree/P4_2023/P4_English_2023_SA2_-_Pei_Hwa.pdf",
     "sizeKB": 366.81
+  },
+  {
+    "level": "P4",
+    "subject": "English",
+    "year": "2023",
+    "type": "SA2",
+    "school": "Plmgs",
+    "filename": "P4_english_2023_SA2_-_Plmgs.pdf",
+    "path": "data/testpapersfree/P4_2023/P4_english_2023_SA2_-_Plmgs.pdf",
+    "sizeKB": 1222.35
   },
   {
     "level": "P4",
@@ -3254,6 +3984,16 @@
     "subject": "English",
     "year": "2023",
     "type": "WA2",
+    "school": "Acsj",
+    "filename": "P4_english_2023_WA2_-_Acsj.pdf",
+    "path": "data/testpapersfree/P4_2023/P4_english_2023_WA2_-_Acsj.pdf",
+    "sizeKB": 1071.72
+  },
+  {
+    "level": "P4",
+    "subject": "English",
+    "year": "2023",
+    "type": "WA2",
     "school": "Anglo Chinese",
     "filename": "P4_English_2023_WA2_-_Anglo_Chinese.pdf",
     "path": "data/testpapersfree/P4_2023/P4_English_2023_WA2_-_Anglo_Chinese.pdf",
@@ -3324,10 +4064,30 @@
     "subject": "English",
     "year": "2023",
     "type": "WA2",
+    "school": "Plmgs",
+    "filename": "P4_english_2023_WA2_-_Plmgs.pdf",
+    "path": "data/testpapersfree/P4_2023/P4_english_2023_WA2_-_Plmgs.pdf",
+    "sizeKB": 965.71
+  },
+  {
+    "level": "P4",
+    "subject": "English",
+    "year": "2023",
+    "type": "WA2",
     "school": "Red Swastika",
     "filename": "P4_English_2023_WA2_-_Red_Swastika.pdf",
     "path": "data/testpapersfree/P4_2023/P4_English_2023_WA2_-_Red_Swastika.pdf",
     "sizeKB": 190.5
+  },
+  {
+    "level": "P4",
+    "subject": "English",
+    "year": "2023",
+    "type": "WA2",
+    "school": "Rosyth",
+    "filename": "P4_english_2023_WA2_-_Rosyth.pdf",
+    "path": "data/testpapersfree/P4_2023/P4_english_2023_WA2_-_Rosyth.pdf",
+    "sizeKB": 1265.29
   },
   {
     "level": "P4",
@@ -3361,6 +4121,26 @@
   },
   {
     "level": "P4",
+    "subject": "English",
+    "year": "2023",
+    "type": "WA3",
+    "school": "St Hildas",
+    "filename": "P4_english_2023_WA3_-_St_Hildas.pdf",
+    "path": "data/testpapersfree/P4_2023/P4_english_2023_WA3_-_St_Hildas.pdf",
+    "sizeKB": 1104.03
+  },
+  {
+    "level": "P4",
+    "subject": "Maths",
+    "year": "2023",
+    "type": "SA2",
+    "school": "Acsj",
+    "filename": "P4_maths_2023_SA2_-_Acsj.pdf",
+    "path": "data/testpapersfree/P4_2023/P4_maths_2023_SA2_-_Acsj.pdf",
+    "sizeKB": 1653.57
+  },
+  {
+    "level": "P4",
     "subject": "Maths",
     "year": "2023",
     "type": "SA2",
@@ -3388,6 +4168,16 @@
     "filename": "P4_Maths_2023_SA2_-_CHIJ.pdf",
     "path": "data/testpapersfree/P4_2023/P4_Maths_2023_SA2_-_CHIJ.pdf",
     "sizeKB": 526.45
+  },
+  {
+    "level": "P4",
+    "subject": "Maths",
+    "year": "2023",
+    "type": "SA2",
+    "school": "CHIJ St. Nicholas",
+    "filename": "P4_maths_2023_SA2_-_CHIJ_St._Nicholas.pdf",
+    "path": "data/testpapersfree/P4_2023/P4_maths_2023_SA2_-_CHIJ_St._Nicholas.pdf",
+    "sizeKB": 1787.72
   },
   {
     "level": "P4",
@@ -3474,6 +4264,16 @@
     "subject": "Maths",
     "year": "2023",
     "type": "SA2",
+    "school": "Plmgs",
+    "filename": "P4_maths_2023_SA2_-_Plmgs.pdf",
+    "path": "data/testpapersfree/P4_2023/P4_maths_2023_SA2_-_Plmgs.pdf",
+    "sizeKB": 1455.36
+  },
+  {
+    "level": "P4",
+    "subject": "Maths",
+    "year": "2023",
+    "type": "SA2",
     "school": "Red Swastika",
     "filename": "P4_Maths_2023_SA2_-_Red_Swastika.pdf",
     "path": "data/testpapersfree/P4_2023/P4_Maths_2023_SA2_-_Red_Swastika.pdf",
@@ -3528,6 +4328,16 @@
     "filename": "P4_Maths_2023_WA1_-_ACS_Junior.pdf",
     "path": "data/testpapersfree/P4_2023/P4_Maths_2023_WA1_-_ACS_Junior.pdf",
     "sizeKB": 127.46
+  },
+  {
+    "level": "P4",
+    "subject": "Maths",
+    "year": "2023",
+    "type": "WA1",
+    "school": "Acsj",
+    "filename": "P4_maths_2023_WA1_-_Acsj.pdf",
+    "path": "data/testpapersfree/P4_2023/P4_maths_2023_WA1_-_Acsj.pdf",
+    "sizeKB": 932.48
   },
   {
     "level": "P4",
@@ -3604,6 +4414,16 @@
     "subject": "Maths",
     "year": "2023",
     "type": "WA1",
+    "school": "Plmgs",
+    "filename": "P4_maths_2023_WA1_-_Plmgs.pdf",
+    "path": "data/testpapersfree/P4_2023/P4_maths_2023_WA1_-_Plmgs.pdf",
+    "sizeKB": 929.67
+  },
+  {
+    "level": "P4",
+    "subject": "Maths",
+    "year": "2023",
+    "type": "WA1",
     "school": "Raffles Girls",
     "filename": "P4_Maths_2023_WA1_-_Raffles_Girls.pdf",
     "path": "data/testpapersfree/P4_2023/P4_Maths_2023_WA1_-_Raffles_Girls.pdf",
@@ -3648,6 +4468,16 @@
     "filename": "P4_Maths_2023_WA2_-_ACS_Junior.pdf",
     "path": "data/testpapersfree/P4_2023/P4_Maths_2023_WA2_-_ACS_Junior.pdf",
     "sizeKB": 168.18
+  },
+  {
+    "level": "P4",
+    "subject": "Maths",
+    "year": "2023",
+    "type": "WA2",
+    "school": "Acsj",
+    "filename": "P4_maths_2023_WA2_-_Acsj.pdf",
+    "path": "data/testpapersfree/P4_2023/P4_maths_2023_WA2_-_Acsj.pdf",
+    "sizeKB": 987.94
   },
   {
     "level": "P4",
@@ -3714,6 +4544,26 @@
     "subject": "Maths",
     "year": "2023",
     "type": "WA2",
+    "school": "Plmgs",
+    "filename": "P4_maths_2023_WA2_-_Plmgs.pdf",
+    "path": "data/testpapersfree/P4_2023/P4_maths_2023_WA2_-_Plmgs.pdf",
+    "sizeKB": 905.09
+  },
+  {
+    "level": "P4",
+    "subject": "Maths",
+    "year": "2023",
+    "type": "WA2",
+    "school": "Raffles",
+    "filename": "P4_maths_2023_WA2_-_Raffles.pdf",
+    "path": "data/testpapersfree/P4_2023/P4_maths_2023_WA2_-_Raffles.pdf",
+    "sizeKB": 1568.14
+  },
+  {
+    "level": "P4",
+    "subject": "Maths",
+    "year": "2023",
+    "type": "WA2",
     "school": "Red Swastika",
     "filename": "P4_Maths_2023_WA2_-_Red_Swastika.pdf",
     "path": "data/testpapersfree/P4_2023/P4_Maths_2023_WA2_-_Red_Swastika.pdf",
@@ -3728,6 +4578,36 @@
     "filename": "P4_Maths_2023_WA2_-_Rosyth.pdf",
     "path": "data/testpapersfree/P4_2023/P4_Maths_2023_WA2_-_Rosyth.pdf",
     "sizeKB": 205.23
+  },
+  {
+    "level": "P4",
+    "subject": "Maths",
+    "year": "2023",
+    "type": "WA3",
+    "school": "Catholic High",
+    "filename": "P4_maths_2023_WA3_-_Catholic_High.pdf",
+    "path": "data/testpapersfree/P4_2023/P4_maths_2023_WA3_-_Catholic_High.pdf",
+    "sizeKB": 799.89
+  },
+  {
+    "level": "P4",
+    "subject": "Maths",
+    "year": "2023",
+    "type": "WA3",
+    "school": "Pei Hwa",
+    "filename": "P4_maths_2023_WA3_-_Pei_Hwa.pdf",
+    "path": "data/testpapersfree/P4_2023/P4_maths_2023_WA3_-_Pei_Hwa.pdf",
+    "sizeKB": 1016.55
+  },
+  {
+    "level": "P4",
+    "subject": "Science",
+    "year": "2023",
+    "type": "SA2",
+    "school": "Acsj",
+    "filename": "P4_science_2023_SA2_-_Acsj.pdf",
+    "path": "data/testpapersfree/P4_2023/P4_science_2023_SA2_-_Acsj.pdf",
+    "sizeKB": 2533.36
   },
   {
     "level": "P4",
@@ -3758,6 +4638,16 @@
     "filename": "P4_Science_2023_SA2_-_CHIJ.pdf",
     "path": "data/testpapersfree/P4_2023/P4_Science_2023_SA2_-_CHIJ.pdf",
     "sizeKB": 829.98
+  },
+  {
+    "level": "P4",
+    "subject": "Science",
+    "year": "2023",
+    "type": "SA2",
+    "school": "CHIJ St. Nicholas",
+    "filename": "P4_science_2023_SA2_-_CHIJ_St._Nicholas.pdf",
+    "path": "data/testpapersfree/P4_2023/P4_science_2023_SA2_-_CHIJ_St._Nicholas.pdf",
+    "sizeKB": 2070.13
   },
   {
     "level": "P4",
@@ -3834,6 +4724,16 @@
     "subject": "Science",
     "year": "2023",
     "type": "SA2",
+    "school": "Plmgs",
+    "filename": "P4_science_2023_SA2_-_Plmgs.pdf",
+    "path": "data/testpapersfree/P4_2023/P4_science_2023_SA2_-_Plmgs.pdf",
+    "sizeKB": 1839.3
+  },
+  {
+    "level": "P4",
+    "subject": "Science",
+    "year": "2023",
+    "type": "SA2",
     "school": "Red Swastika",
     "filename": "P4_Science_2023_SA2_-_Red_Swastika.pdf",
     "path": "data/testpapersfree/P4_2023/P4_Science_2023_SA2_-_Red_Swastika.pdf",
@@ -3868,6 +4768,16 @@
     "filename": "P4_Science_2023_SA2_-_Tao_Nan.pdf",
     "path": "data/testpapersfree/P4_2023/P4_Science_2023_SA2_-_Tao_Nan.pdf",
     "sizeKB": 610.97
+  },
+  {
+    "level": "P4",
+    "subject": "Science",
+    "year": "2023",
+    "type": "WA1",
+    "school": "Acsj",
+    "filename": "P4_science_2023_WA1_-_Acsj.pdf",
+    "path": "data/testpapersfree/P4_2023/P4_science_2023_WA1_-_Acsj.pdf",
+    "sizeKB": 982.79
   },
   {
     "level": "P4",
@@ -3928,6 +4838,16 @@
     "filename": "P4_Science_2023_WA1_-_Nan_Hua.pdf",
     "path": "data/testpapersfree/P4_2023/P4_Science_2023_WA1_-_Nan_Hua.pdf",
     "sizeKB": 209.67
+  },
+  {
+    "level": "P4",
+    "subject": "Science",
+    "year": "2023",
+    "type": "WA1",
+    "school": "Plmgs",
+    "filename": "P4_science_2023_WA1_-_Plmgs.pdf",
+    "path": "data/testpapersfree/P4_2023/P4_science_2023_WA1_-_Plmgs.pdf",
+    "sizeKB": 989.85
   },
   {
     "level": "P4",
@@ -4038,6 +4958,16 @@
     "filename": "P4_Science_2023_WA3_-_Nan_Hua.pdf",
     "path": "data/testpapersfree/P4_2023/P4_Science_2023_WA3_-_Nan_Hua.pdf",
     "sizeKB": 229.15
+  },
+  {
+    "level": "P4",
+    "subject": "Chinese",
+    "year": "2022",
+    "type": "SA1",
+    "school": "ACS",
+    "filename": "P4_chinese_2022_SA1_-_ACS.pdf",
+    "path": "data/testpapersfree/P4_2022/P4_chinese_2022_SA1_-_ACS.pdf",
+    "sizeKB": 984.09
   },
   {
     "level": "P4",
@@ -4158,6 +5088,16 @@
     "filename": "P4_Chinese_2022_SA1_-_Tao_Nan.pdf",
     "path": "data/testpapersfree/P4_2022/P4_Chinese_2022_SA1_-_Tao_Nan.pdf",
     "sizeKB": 868.07
+  },
+  {
+    "level": "P4",
+    "subject": "Chinese",
+    "year": "2022",
+    "type": "SA2",
+    "school": "ACS",
+    "filename": "P4_chinese_2022_SA2_-_ACS.pdf",
+    "path": "data/testpapersfree/P4_2022/P4_chinese_2022_SA2_-_ACS.pdf",
+    "sizeKB": 982.41
   },
   {
     "level": "P4",
@@ -4294,6 +5234,16 @@
     "subject": "English",
     "year": "2022",
     "type": "SA1",
+    "school": "ACS",
+    "filename": "P4_english_2022_SA1_-_ACS.pdf",
+    "path": "data/testpapersfree/P4_2022/P4_english_2022_SA1_-_ACS.pdf",
+    "sizeKB": 997.33
+  },
+  {
+    "level": "P4",
+    "subject": "English",
+    "year": "2022",
+    "type": "SA1",
     "school": "Catholic High",
     "filename": "P4_English_2022_SA1_-_Catholic_High.pdf",
     "path": "data/testpapersfree/P4_2022/P4_English_2022_SA1_-_Catholic_High.pdf",
@@ -4408,6 +5358,16 @@
     "filename": "P4_English_2022_SA1_-_Tao_Nan.pdf",
     "path": "data/testpapersfree/P4_2022/P4_English_2022_SA1_-_Tao_Nan.pdf",
     "sizeKB": 915.64
+  },
+  {
+    "level": "P4",
+    "subject": "English",
+    "year": "2022",
+    "type": "SA2",
+    "school": "ACS",
+    "filename": "P4_english_2022_SA2_-_ACS.pdf",
+    "path": "data/testpapersfree/P4_2022/P4_english_2022_SA2_-_ACS.pdf",
+    "sizeKB": 1149.15
   },
   {
     "level": "P4",
@@ -4564,6 +5524,16 @@
     "subject": "English",
     "year": "2022",
     "type": "WA1",
+    "school": "Catholic High",
+    "filename": "P4_english_2022_WA1_-_Catholic_High.pdf",
+    "path": "data/testpapersfree/P4_2022/P4_english_2022_WA1_-_Catholic_High.pdf",
+    "sizeKB": 926.12
+  },
+  {
+    "level": "P4",
+    "subject": "English",
+    "year": "2022",
+    "type": "WA1",
     "school": "Nan Hua",
     "filename": "P4_English_2022_WA1_-_Nan_Hua.pdf",
     "path": "data/testpapersfree/P4_2022/P4_English_2022_WA1_-_Nan_Hua.pdf",
@@ -4698,6 +5668,16 @@
     "filename": "P4_Maths_2022_SA1_-_Tao_Nan.pdf",
     "path": "data/testpapersfree/P4_2022/P4_Maths_2022_SA1_-_Tao_Nan.pdf",
     "sizeKB": 1078.57
+  },
+  {
+    "level": "P4",
+    "subject": "Maths",
+    "year": "2022",
+    "type": "SA2",
+    "school": "ACS",
+    "filename": "P4_maths_2022_SA2_-_ACS.pdf",
+    "path": "data/testpapersfree/P4_2022/P4_maths_2022_SA2_-_ACS.pdf",
+    "sizeKB": 1046.24
   },
   {
     "level": "P4",
@@ -4923,6 +5903,26 @@
     "level": "P4",
     "subject": "Maths",
     "year": "2022",
+    "type": "WA2",
+    "school": "Raffles Girls",
+    "filename": "P4_maths_2022_WA2_-_Raffles_Girls.pdf",
+    "path": "data/testpapersfree/P4_2022/P4_maths_2022_WA2_-_Raffles_Girls.pdf",
+    "sizeKB": 791.23
+  },
+  {
+    "level": "P4",
+    "subject": "Maths",
+    "year": "2022",
+    "type": "WA3",
+    "school": "Nan Hua",
+    "filename": "P4_maths_2022_WA3_-_Nan_Hua.pdf",
+    "path": "data/testpapersfree/P4_2022/P4_maths_2022_WA3_-_Nan_Hua.pdf",
+    "sizeKB": 688.01
+  },
+  {
+    "level": "P4",
+    "subject": "Maths",
+    "year": "2022",
     "type": "WA3",
     "school": "Raffles Girls",
     "filename": "P4_Maths_2022_WA3_-_Raffles_Girls.pdf",
@@ -4948,6 +5948,16 @@
     "filename": "P4_Science_2022_CA1_-_Nan_Hua.pdf",
     "path": "data/testpapersfree/P4_2022/P4_Science_2022_CA1_-_Nan_Hua.pdf",
     "sizeKB": 948.63
+  },
+  {
+    "level": "P4",
+    "subject": "Science",
+    "year": "2022",
+    "type": "SA1",
+    "school": "ACS",
+    "filename": "P4_science_2022_SA1_-_ACS.pdf",
+    "path": "data/testpapersfree/P4_2022/P4_science_2022_SA1_-_ACS.pdf",
+    "sizeKB": 1358.93
   },
   {
     "level": "P4",
@@ -5254,6 +6264,16 @@
     "subject": "Science",
     "year": "2022",
     "type": "WA1",
+    "school": "Nan Hua",
+    "filename": "P4_science_2022_WA1_-_Nan_Hua.pdf",
+    "path": "data/testpapersfree/P4_2022/P4_science_2022_WA1_-_Nan_Hua.pdf",
+    "sizeKB": 963.43
+  },
+  {
+    "level": "P4",
+    "subject": "Science",
+    "year": "2022",
+    "type": "WA1",
     "school": "Raffles Girls",
     "filename": "P4_Science_2022_WA1_-_Raffles_Girls.pdf",
     "path": "data/testpapersfree/P4_2022/P4_Science_2022_WA1_-_Raffles_Girls.pdf",
@@ -5304,6 +6324,16 @@
     "subject": "Chinese",
     "year": "2021",
     "type": "CA1",
+    "school": "Acsj",
+    "filename": "P4_chinese_2021_CA1_-_Acsj.pdf",
+    "path": "data/testpapersfree/P4_2021/P4_chinese_2021_CA1_-_Acsj.pdf",
+    "sizeKB": 962.36
+  },
+  {
+    "level": "P4",
+    "subject": "Chinese",
+    "year": "2021",
+    "type": "CA1",
     "school": "Red Swastika",
     "filename": "Primary_4_Chinese_2021_CA1_-_Red_Swastika.pdf",
     "path": "data/testpapersfree/P4_2021/Primary_4_Chinese_2021_CA1_-_Red_Swastika.pdf",
@@ -5338,6 +6368,26 @@
     "filename": "Primary_4_Chinese_2021_SA1_-_ACS_Junior.pdf",
     "path": "data/testpapersfree/P4_2021/Primary_4_Chinese_2021_SA1_-_ACS_Junior.pdf",
     "sizeKB": 743.58
+  },
+  {
+    "level": "P4",
+    "subject": "Chinese",
+    "year": "2021",
+    "type": "SA1",
+    "school": "Acsj",
+    "filename": "P4_chinese_2021_SA1_-_Acsj.pdf",
+    "path": "data/testpapersfree/P4_2021/P4_chinese_2021_SA1_-_Acsj.pdf",
+    "sizeKB": 1090.78
+  },
+  {
+    "level": "P4",
+    "subject": "Chinese",
+    "year": "2021",
+    "type": "SA1",
+    "school": "Acsp",
+    "filename": "P4_chinese_2021_SA1_-_Acsp.pdf",
+    "path": "data/testpapersfree/P4_2021/P4_chinese_2021_SA1_-_Acsp.pdf",
+    "sizeKB": 939.85
   },
   {
     "level": "P4",
@@ -5441,6 +6491,86 @@
   },
   {
     "level": "P4",
+    "subject": "Chinese",
+    "year": "2021",
+    "type": "SA2",
+    "school": "Acsj",
+    "filename": "P4_chinese_2021_SA2_-_Acsj.pdf",
+    "path": "data/testpapersfree/P4_2021/P4_chinese_2021_SA2_-_Acsj.pdf",
+    "sizeKB": 1009.88
+  },
+  {
+    "level": "P4",
+    "subject": "Chinese",
+    "year": "2021",
+    "type": "SA2",
+    "school": "Acsp",
+    "filename": "P4_chinese_2021_SA2_-_Acsp.pdf",
+    "path": "data/testpapersfree/P4_2021/P4_chinese_2021_SA2_-_Acsp.pdf",
+    "sizeKB": 873.59
+  },
+  {
+    "level": "P4",
+    "subject": "Chinese",
+    "year": "2021",
+    "type": "SA2",
+    "school": "CHIJ St. Nicholas",
+    "filename": "P4_chinese_2021_SA2_-_CHIJ_St._Nicholas.pdf",
+    "path": "data/testpapersfree/P4_2021/P4_chinese_2021_SA2_-_CHIJ_St._Nicholas.pdf",
+    "sizeKB": 1156.36
+  },
+  {
+    "level": "P4",
+    "subject": "Chinese",
+    "year": "2021",
+    "type": "SA2",
+    "school": "Henry Park",
+    "filename": "P4_chinese_2021_SA2_-_Henry_Park.pdf",
+    "path": "data/testpapersfree/P4_2021/P4_chinese_2021_SA2_-_Henry_Park.pdf",
+    "sizeKB": 1056.05
+  },
+  {
+    "level": "P4",
+    "subject": "Chinese",
+    "year": "2021",
+    "type": "SA2",
+    "school": "Maris Stella",
+    "filename": "P4_chinese_2021_SA2_-_Maris_Stella.pdf",
+    "path": "data/testpapersfree/P4_2021/P4_chinese_2021_SA2_-_Maris_Stella.pdf",
+    "sizeKB": 922.56
+  },
+  {
+    "level": "P4",
+    "subject": "Chinese",
+    "year": "2021",
+    "type": "SA2",
+    "school": "Methodist Girls",
+    "filename": "P4_chinese_2021_SA2_-_Methodist_Girls.pdf",
+    "path": "data/testpapersfree/P4_2021/P4_chinese_2021_SA2_-_Methodist_Girls.pdf",
+    "sizeKB": 1499.0
+  },
+  {
+    "level": "P4",
+    "subject": "Chinese",
+    "year": "2021",
+    "type": "SA2",
+    "school": "Rosyth",
+    "filename": "P4_chinese_2021_SA2_-_Rosyth.pdf",
+    "path": "data/testpapersfree/P4_2021/P4_chinese_2021_SA2_-_Rosyth.pdf",
+    "sizeKB": 1105.18
+  },
+  {
+    "level": "P4",
+    "subject": "Chinese",
+    "year": "2021",
+    "type": "SA2",
+    "school": "Singapore Chinese Girls",
+    "filename": "P4_chinese_2021_SA2_-_Singapore_Chinese_Girls.pdf",
+    "path": "data/testpapersfree/P4_2021/P4_chinese_2021_SA2_-_Singapore_Chinese_Girls.pdf",
+    "sizeKB": 1386.48
+  },
+  {
+    "level": "P4",
     "subject": "English",
     "year": "2021",
     "type": "CA1",
@@ -5448,6 +6578,16 @@
     "filename": "P4_English_2021_CA1_-_ACS_Junior.pdf",
     "path": "data/testpapersfree/P4_2021/P4_English_2021_CA1_-_ACS_Junior.pdf",
     "sizeKB": 665.19
+  },
+  {
+    "level": "P4",
+    "subject": "English",
+    "year": "2021",
+    "type": "CA1",
+    "school": "Acsj",
+    "filename": "P4_english_2021_CA1_-_Acsj.pdf",
+    "path": "data/testpapersfree/P4_2021/P4_english_2021_CA1_-_Acsj.pdf",
+    "sizeKB": 1011.04
   },
   {
     "level": "P4",
@@ -5498,6 +6638,16 @@
     "filename": "P4_English_2021_CA2_-_ACS_Primary.pdf",
     "path": "data/testpapersfree/P4_2021/P4_English_2021_CA2_-_ACS_Primary.pdf",
     "sizeKB": 785.53
+  },
+  {
+    "level": "P4",
+    "subject": "English",
+    "year": "2021",
+    "type": "CA2",
+    "school": "Acsp",
+    "filename": "P4_english_2021_CA2_-_Acsp.pdf",
+    "path": "data/testpapersfree/P4_2021/P4_english_2021_CA2_-_Acsp.pdf",
+    "sizeKB": 1152.19
   },
   {
     "level": "P4",
@@ -5574,6 +6724,26 @@
     "subject": "English",
     "year": "2021",
     "type": "SA1",
+    "school": "Acsj",
+    "filename": "P4_english_2021_SA1_-_Acsj.pdf",
+    "path": "data/testpapersfree/P4_2021/P4_english_2021_SA1_-_Acsj.pdf",
+    "sizeKB": 1425.7
+  },
+  {
+    "level": "P4",
+    "subject": "English",
+    "year": "2021",
+    "type": "SA1",
+    "school": "Acsp",
+    "filename": "P4_english_2021_SA1_-_Acsp.pdf",
+    "path": "data/testpapersfree/P4_2021/P4_english_2021_SA1_-_Acsp.pdf",
+    "sizeKB": 1542.85
+  },
+  {
+    "level": "P4",
+    "subject": "English",
+    "year": "2021",
+    "type": "SA1",
     "school": "Anglo Chinese Junior",
     "filename": "P4_English_SA1_2021_-_Anglo_Chinese_Junior.pdf",
     "path": "data/testpapersfree/P4_2021/P4_English_SA1_2021_-_Anglo_Chinese_Junior.pdf",
@@ -5608,6 +6778,16 @@
     "filename": "P4_English_2021_SA1_-_Nan_Hua.pdf",
     "path": "data/testpapersfree/P4_2021/P4_English_2021_SA1_-_Nan_Hua.pdf",
     "sizeKB": 967.17
+  },
+  {
+    "level": "P4",
+    "subject": "English",
+    "year": "2021",
+    "type": "SA1",
+    "school": "Raffles",
+    "filename": "P4_english_2021_SA1_-_Raffles.pdf",
+    "path": "data/testpapersfree/P4_2021/P4_english_2021_SA1_-_Raffles.pdf",
+    "sizeKB": 1583.32
   },
   {
     "level": "P4",
@@ -5664,6 +6844,26 @@
     "subject": "English",
     "year": "2021",
     "type": "SA2",
+    "school": "Acsj",
+    "filename": "P4_english_2021_SA2_-_Acsj.pdf",
+    "path": "data/testpapersfree/P4_2021/P4_english_2021_SA2_-_Acsj.pdf",
+    "sizeKB": 1262.26
+  },
+  {
+    "level": "P4",
+    "subject": "English",
+    "year": "2021",
+    "type": "SA2",
+    "school": "Acsp",
+    "filename": "P4_english_2021_SA2_-_Acsp.pdf",
+    "path": "data/testpapersfree/P4_2021/P4_english_2021_SA2_-_Acsp.pdf",
+    "sizeKB": 1450.0
+  },
+  {
+    "level": "P4",
+    "subject": "English",
+    "year": "2021",
+    "type": "SA2",
     "school": "Anglo Chinese",
     "filename": "P4_English_SA2_2021_-_Anglo_Chinese.pdf",
     "path": "data/testpapersfree/P4_2021/P4_English_SA2_2021_-_Anglo_Chinese.pdf",
@@ -5698,6 +6898,16 @@
     "filename": "P4_English_SA2_2021_-_CHIJ.pdf",
     "path": "data/testpapersfree/P4_2021/P4_English_SA2_2021_-_CHIJ.pdf",
     "sizeKB": 896.21
+  },
+  {
+    "level": "P4",
+    "subject": "English",
+    "year": "2021",
+    "type": "SA2",
+    "school": "CHIJ St. Nicholas",
+    "filename": "P4_english_2021_SA2_-_CHIJ_St._Nicholas.pdf",
+    "path": "data/testpapersfree/P4_2021/P4_english_2021_SA2_-_CHIJ_St._Nicholas.pdf",
+    "sizeKB": 1467.22
   },
   {
     "level": "P4",
@@ -5748,6 +6958,16 @@
     "filename": "P4_English_SA2_2021_-_Nanyang.pdf",
     "path": "data/testpapersfree/P4_2021/P4_English_SA2_2021_-_Nanyang.pdf",
     "sizeKB": 469.15
+  },
+  {
+    "level": "P4",
+    "subject": "English",
+    "year": "2021",
+    "type": "SA2",
+    "school": "Raffles",
+    "filename": "P4_english_2021_SA2_-_Raffles.pdf",
+    "path": "data/testpapersfree/P4_2021/P4_english_2021_SA2_-_Raffles.pdf",
+    "sizeKB": 1507.41
   },
   {
     "level": "P4",
@@ -5824,6 +7044,26 @@
     "subject": "Maths",
     "year": "2021",
     "type": "CA1",
+    "school": "Acsj",
+    "filename": "P4_maths_2021_CA1_-_Acsj.pdf",
+    "path": "data/testpapersfree/P4_2021/P4_maths_2021_CA1_-_Acsj.pdf",
+    "sizeKB": 821.1
+  },
+  {
+    "level": "P4",
+    "subject": "Maths",
+    "year": "2021",
+    "type": "CA1",
+    "school": "Acsp",
+    "filename": "P4_maths_2021_CA1_-_Acsp.pdf",
+    "path": "data/testpapersfree/P4_2021/P4_maths_2021_CA1_-_Acsp.pdf",
+    "sizeKB": 849.0
+  },
+  {
+    "level": "P4",
+    "subject": "Maths",
+    "year": "2021",
+    "type": "CA1",
     "school": "Catholic High",
     "filename": "P4_Maths_2021_CA1_-_Catholic_High.pdf",
     "path": "data/testpapersfree/P4_2021/P4_Maths_2021_CA1_-_Catholic_High.pdf",
@@ -5858,6 +7098,16 @@
     "filename": "P4_Maths_2021_CA2_-_ACS_Junior.pdf",
     "path": "data/testpapersfree/P4_2021/P4_Maths_2021_CA2_-_ACS_Junior.pdf",
     "sizeKB": 673.06
+  },
+  {
+    "level": "P4",
+    "subject": "Maths",
+    "year": "2021",
+    "type": "CA2",
+    "school": "Acsj",
+    "filename": "P4_maths_2021_CA2_-_Acsj.pdf",
+    "path": "data/testpapersfree/P4_2021/P4_maths_2021_CA2_-_Acsj.pdf",
+    "sizeKB": 937.33
   },
   {
     "level": "P4",
@@ -5924,6 +7174,26 @@
     "subject": "Maths",
     "year": "2021",
     "type": "SA1",
+    "school": "Acsj",
+    "filename": "P4_maths_2021_SA1_-_Acsj.pdf",
+    "path": "data/testpapersfree/P4_2021/P4_maths_2021_SA1_-_Acsj.pdf",
+    "sizeKB": 1454.17
+  },
+  {
+    "level": "P4",
+    "subject": "Maths",
+    "year": "2021",
+    "type": "SA1",
+    "school": "Acsp",
+    "filename": "P4_maths_2021_SA1_-_Acsp.pdf",
+    "path": "data/testpapersfree/P4_2021/P4_maths_2021_SA1_-_Acsp.pdf",
+    "sizeKB": 1116.63
+  },
+  {
+    "level": "P4",
+    "subject": "Maths",
+    "year": "2021",
+    "type": "SA1",
     "school": "Catholic High",
     "filename": "P4_Maths_2021_SA1_-_Catholic_High.pdf",
     "path": "data/testpapersfree/P4_2021/P4_Maths_2021_SA1_-_Catholic_High.pdf",
@@ -5984,6 +7254,16 @@
     "subject": "Maths",
     "year": "2021",
     "type": "SA1",
+    "school": "Raffles",
+    "filename": "P4_maths_2021_SA1_-_Raffles.pdf",
+    "path": "data/testpapersfree/P4_2021/P4_maths_2021_SA1_-_Raffles.pdf",
+    "sizeKB": 1476.53
+  },
+  {
+    "level": "P4",
+    "subject": "Maths",
+    "year": "2021",
+    "type": "SA1",
     "school": "Raffles Girls",
     "filename": "P4_Maths_2021_SA1_-_Raffles_Girls.pdf",
     "path": "data/testpapersfree/P4_2021/P4_Maths_2021_SA1_-_Raffles_Girls.pdf",
@@ -6031,6 +7311,126 @@
   },
   {
     "level": "P4",
+    "subject": "Maths",
+    "year": "2021",
+    "type": "SA2",
+    "school": "Acsj",
+    "filename": "P4_maths_2021_SA2_-_Acsj.pdf",
+    "path": "data/testpapersfree/P4_2021/P4_maths_2021_SA2_-_Acsj.pdf",
+    "sizeKB": 1269.34
+  },
+  {
+    "level": "P4",
+    "subject": "Maths",
+    "year": "2021",
+    "type": "SA2",
+    "school": "Acsp",
+    "filename": "P4_maths_2021_SA2_-_Acsp.pdf",
+    "path": "data/testpapersfree/P4_2021/P4_maths_2021_SA2_-_Acsp.pdf",
+    "sizeKB": 1396.0
+  },
+  {
+    "level": "P4",
+    "subject": "Maths",
+    "year": "2021",
+    "type": "SA2",
+    "school": "Catholic High",
+    "filename": "P4_maths_2021_SA2_-_Catholic_High.pdf",
+    "path": "data/testpapersfree/P4_2021/P4_maths_2021_SA2_-_Catholic_High.pdf",
+    "sizeKB": 1320.54
+  },
+  {
+    "level": "P4",
+    "subject": "Maths",
+    "year": "2021",
+    "type": "SA2",
+    "school": "CHIJ St. Nicholas",
+    "filename": "P4_maths_2021_SA2_-_CHIJ_St._Nicholas.pdf",
+    "path": "data/testpapersfree/P4_2021/P4_maths_2021_SA2_-_CHIJ_St._Nicholas.pdf",
+    "sizeKB": 979.67
+  },
+  {
+    "level": "P4",
+    "subject": "Maths",
+    "year": "2021",
+    "type": "SA2",
+    "school": "Henry Park",
+    "filename": "P4_maths_2021_SA2_-_Henry_Park.pdf",
+    "path": "data/testpapersfree/P4_2021/P4_maths_2021_SA2_-_Henry_Park.pdf",
+    "sizeKB": 1384.59
+  },
+  {
+    "level": "P4",
+    "subject": "Maths",
+    "year": "2021",
+    "type": "SA2",
+    "school": "Maris Stella",
+    "filename": "P4_maths_2021_SA2_-_Maris_Stella.pdf",
+    "path": "data/testpapersfree/P4_2021/P4_maths_2021_SA2_-_Maris_Stella.pdf",
+    "sizeKB": 809.68
+  },
+  {
+    "level": "P4",
+    "subject": "Maths",
+    "year": "2021",
+    "type": "SA2",
+    "school": "Nan Hua",
+    "filename": "P4_maths_2021_SA2_-_Nan_Hua.pdf",
+    "path": "data/testpapersfree/P4_2021/P4_maths_2021_SA2_-_Nan_Hua.pdf",
+    "sizeKB": 1392.05
+  },
+  {
+    "level": "P4",
+    "subject": "Maths",
+    "year": "2021",
+    "type": "SA2",
+    "school": "Nanyang",
+    "filename": "P4_maths_2021_SA2_-_Nanyang.pdf",
+    "path": "data/testpapersfree/P4_2021/P4_maths_2021_SA2_-_Nanyang.pdf",
+    "sizeKB": 1514.74
+  },
+  {
+    "level": "P4",
+    "subject": "Maths",
+    "year": "2021",
+    "type": "SA2",
+    "school": "Raffles",
+    "filename": "P4_maths_2021_SA2_-_Raffles.pdf",
+    "path": "data/testpapersfree/P4_2021/P4_maths_2021_SA2_-_Raffles.pdf",
+    "sizeKB": 1380.2
+  },
+  {
+    "level": "P4",
+    "subject": "Maths",
+    "year": "2021",
+    "type": "SA2",
+    "school": "Rosyth",
+    "filename": "P4_maths_2021_SA2_-_Rosyth.pdf",
+    "path": "data/testpapersfree/P4_2021/P4_maths_2021_SA2_-_Rosyth.pdf",
+    "sizeKB": 1075.71
+  },
+  {
+    "level": "P4",
+    "subject": "Maths",
+    "year": "2021",
+    "type": "SA2",
+    "school": "Singapore Chinese Girls",
+    "filename": "P4_maths_2021_SA2_-_Singapore_Chinese_Girls.pdf",
+    "path": "data/testpapersfree/P4_2021/P4_maths_2021_SA2_-_Singapore_Chinese_Girls.pdf",
+    "sizeKB": 1244.78
+  },
+  {
+    "level": "P4",
+    "subject": "Maths",
+    "year": "2021",
+    "type": "SA2",
+    "school": "Tao Nan",
+    "filename": "P4_maths_2021_SA2_-_Tao_Nan.pdf",
+    "path": "data/testpapersfree/P4_2021/P4_maths_2021_SA2_-_Tao_Nan.pdf",
+    "sizeKB": 1391.07
+  },
+  {
+    "level": "P4",
     "subject": "Science",
     "year": "2021",
     "type": "CA1",
@@ -6038,6 +7438,16 @@
     "filename": "P4_Science_2021_CA1_-_ACS_Junior.pdf",
     "path": "data/testpapersfree/P4_2021/P4_Science_2021_CA1_-_ACS_Junior.pdf",
     "sizeKB": 771.32
+  },
+  {
+    "level": "P4",
+    "subject": "Science",
+    "year": "2021",
+    "type": "CA1",
+    "school": "Acsj",
+    "filename": "P4_science_2021_CA1_-_Acsj.pdf",
+    "path": "data/testpapersfree/P4_2021/P4_science_2021_CA1_-_Acsj.pdf",
+    "sizeKB": 947.62
   },
   {
     "level": "P4",
@@ -6058,6 +7468,16 @@
     "filename": "P4_Science_2021_CA1_-_Nan_Hua.pdf",
     "path": "data/testpapersfree/P4_2021/P4_Science_2021_CA1_-_Nan_Hua.pdf",
     "sizeKB": 805.63
+  },
+  {
+    "level": "P4",
+    "subject": "Science",
+    "year": "2021",
+    "type": "CA1",
+    "school": "Red Swastika",
+    "filename": "P4_science_2021_CA1_-_Red_Swastika.pdf",
+    "path": "data/testpapersfree/P4_2021/P4_science_2021_CA1_-_Red_Swastika.pdf",
+    "sizeKB": 1555.02
   },
   {
     "level": "P4",
@@ -6088,6 +7508,26 @@
     "filename": "P4_Science_2021_CA2_-_ACS_Junior.pdf",
     "path": "data/testpapersfree/P4_2021/P4_Science_2021_CA2_-_ACS_Junior.pdf",
     "sizeKB": 824.39
+  },
+  {
+    "level": "P4",
+    "subject": "Science",
+    "year": "2021",
+    "type": "CA2",
+    "school": "Acsj",
+    "filename": "P4_science_2021_CA2_-_Acsj.pdf",
+    "path": "data/testpapersfree/P4_2021/P4_science_2021_CA2_-_Acsj.pdf",
+    "sizeKB": 1118.83
+  },
+  {
+    "level": "P4",
+    "subject": "Science",
+    "year": "2021",
+    "type": "CA2",
+    "school": "Acsp",
+    "filename": "P4_science_2021_CA2_-_Acsp.pdf",
+    "path": "data/testpapersfree/P4_2021/P4_science_2021_CA2_-_Acsp.pdf",
+    "sizeKB": 975.25
   },
   {
     "level": "P4",
@@ -6144,6 +7584,26 @@
     "subject": "Science",
     "year": "2021",
     "type": "SA1",
+    "school": "Acsj",
+    "filename": "P4_science_2021_SA1_-_Acsj.pdf",
+    "path": "data/testpapersfree/P4_2021/P4_science_2021_SA1_-_Acsj.pdf",
+    "sizeKB": 2472.75
+  },
+  {
+    "level": "P4",
+    "subject": "Science",
+    "year": "2021",
+    "type": "SA1",
+    "school": "Acsp",
+    "filename": "P4_science_2021_SA1_-_Acsp.pdf",
+    "path": "data/testpapersfree/P4_2021/P4_science_2021_SA1_-_Acsp.pdf",
+    "sizeKB": 1700.83
+  },
+  {
+    "level": "P4",
+    "subject": "Science",
+    "year": "2021",
+    "type": "SA1",
     "school": "Catholic High",
     "filename": "P4_Science_2021_SA1_-_Catholic_High.pdf",
     "path": "data/testpapersfree/P4_2021/P4_Science_2021_SA1_-_Catholic_High.pdf",
@@ -6158,6 +7618,16 @@
     "filename": "P4_Science_2021_SA1_-_CHIJ.pdf",
     "path": "data/testpapersfree/P4_2021/P4_Science_2021_SA1_-_CHIJ.pdf",
     "sizeKB": 1522.79
+  },
+  {
+    "level": "P4",
+    "subject": "Science",
+    "year": "2021",
+    "type": "SA1",
+    "school": "CHIJ St. Nicholas",
+    "filename": "P4_science_2021_SA1_-_CHIJ_St._Nicholas.pdf",
+    "path": "data/testpapersfree/P4_2021/P4_science_2021_SA1_-_CHIJ_St._Nicholas.pdf",
+    "sizeKB": 2187.39
   },
   {
     "level": "P4",
@@ -6198,6 +7668,16 @@
     "filename": "P4_Science_2021_SA1_-_Nanyang.pdf",
     "path": "data/testpapersfree/P4_2021/P4_Science_2021_SA1_-_Nanyang.pdf",
     "sizeKB": 1411.7
+  },
+  {
+    "level": "P4",
+    "subject": "Science",
+    "year": "2021",
+    "type": "SA1",
+    "school": "Raffles",
+    "filename": "P4_science_2021_SA1_-_Raffles.pdf",
+    "path": "data/testpapersfree/P4_2021/P4_science_2021_SA1_-_Raffles.pdf",
+    "sizeKB": 2378.15
   },
   {
     "level": "P4",
@@ -6248,6 +7728,186 @@
     "filename": "P4_Science_2021_SA1_-_Tao_Nan.pdf",
     "path": "data/testpapersfree/P4_2021/P4_Science_2021_SA1_-_Tao_Nan.pdf",
     "sizeKB": 1347.23
+  },
+  {
+    "level": "P4",
+    "subject": "Science",
+    "year": "2021",
+    "type": "SA2",
+    "school": "Acsj",
+    "filename": "P4_science_2021_SA2_-_Acsj.pdf",
+    "path": "data/testpapersfree/P4_2021/P4_science_2021_SA2_-_Acsj.pdf",
+    "sizeKB": 1748.51
+  },
+  {
+    "level": "P4",
+    "subject": "Science",
+    "year": "2021",
+    "type": "SA2",
+    "school": "Acsp",
+    "filename": "P4_science_2021_SA2_-_Acsp.pdf",
+    "path": "data/testpapersfree/P4_2021/P4_science_2021_SA2_-_Acsp.pdf",
+    "sizeKB": 1788.96
+  },
+  {
+    "level": "P4",
+    "subject": "Science",
+    "year": "2021",
+    "type": "SA2",
+    "school": "Catholic High",
+    "filename": "P4_science_2021_SA2_-_Catholic_High.pdf",
+    "path": "data/testpapersfree/P4_2021/P4_science_2021_SA2_-_Catholic_High.pdf",
+    "sizeKB": 1665.61
+  },
+  {
+    "level": "P4",
+    "subject": "Science",
+    "year": "2021",
+    "type": "SA2",
+    "school": "CHIJ St. Nicholas",
+    "filename": "P4_science_2021_SA2_-_CHIJ_St._Nicholas.pdf",
+    "path": "data/testpapersfree/P4_2021/P4_science_2021_SA2_-_CHIJ_St._Nicholas.pdf",
+    "sizeKB": 2226.29
+  },
+  {
+    "level": "P4",
+    "subject": "Science",
+    "year": "2021",
+    "type": "SA2",
+    "school": "Henry Park",
+    "filename": "P4_science_2021_SA2_-_Henry_Park.pdf",
+    "path": "data/testpapersfree/P4_2021/P4_science_2021_SA2_-_Henry_Park.pdf",
+    "sizeKB": 1899.25
+  },
+  {
+    "level": "P4",
+    "subject": "Science",
+    "year": "2021",
+    "type": "SA2",
+    "school": "Maris Stella",
+    "filename": "P4_science_2021_SA2_-_Maris_Stella.pdf",
+    "path": "data/testpapersfree/P4_2021/P4_science_2021_SA2_-_Maris_Stella.pdf",
+    "sizeKB": 967.18
+  },
+  {
+    "level": "P4",
+    "subject": "Science",
+    "year": "2021",
+    "type": "SA2",
+    "school": "Methodist Girls",
+    "filename": "P4_science_2021_SA2_-_Methodist_Girls.pdf",
+    "path": "data/testpapersfree/P4_2021/P4_science_2021_SA2_-_Methodist_Girls.pdf",
+    "sizeKB": 1495.95
+  },
+  {
+    "level": "P4",
+    "subject": "Science",
+    "year": "2021",
+    "type": "SA2",
+    "school": "Nan Hua",
+    "filename": "P4_science_2021_SA2_-_Nan_Hua.pdf",
+    "path": "data/testpapersfree/P4_2021/P4_science_2021_SA2_-_Nan_Hua.pdf",
+    "sizeKB": 2179.43
+  },
+  {
+    "level": "P4",
+    "subject": "Science",
+    "year": "2021",
+    "type": "SA2",
+    "school": "Nanyang",
+    "filename": "P4_science_2021_SA2_-_Nanyang.pdf",
+    "path": "data/testpapersfree/P4_2021/P4_science_2021_SA2_-_Nanyang.pdf",
+    "sizeKB": 1882.51
+  },
+  {
+    "level": "P4",
+    "subject": "Science",
+    "year": "2021",
+    "type": "SA2",
+    "school": "Raffles",
+    "filename": "P4_science_2021_SA2_-_Raffles.pdf",
+    "path": "data/testpapersfree/P4_2021/P4_science_2021_SA2_-_Raffles.pdf",
+    "sizeKB": 2072.01
+  },
+  {
+    "level": "P4",
+    "subject": "Science",
+    "year": "2021",
+    "type": "SA2",
+    "school": "Red Swastika",
+    "filename": "P4_science_2021_SA2_-_Red_Swastika.pdf",
+    "path": "data/testpapersfree/P4_2021/P4_science_2021_SA2_-_Red_Swastika.pdf",
+    "sizeKB": 1830.39
+  },
+  {
+    "level": "P4",
+    "subject": "Science",
+    "year": "2021",
+    "type": "SA2",
+    "school": "Rosyth",
+    "filename": "P4_science_2021_SA2_-_Rosyth.pdf",
+    "path": "data/testpapersfree/P4_2021/P4_science_2021_SA2_-_Rosyth.pdf",
+    "sizeKB": 1180.49
+  },
+  {
+    "level": "P4",
+    "subject": "Science",
+    "year": "2021",
+    "type": "SA2",
+    "school": "Singapore Chinese Girls",
+    "filename": "P4_science_2021_SA2_-_Singapore_Chinese_Girls.pdf",
+    "path": "data/testpapersfree/P4_2021/P4_science_2021_SA2_-_Singapore_Chinese_Girls.pdf",
+    "sizeKB": 2136.83
+  },
+  {
+    "level": "P4",
+    "subject": "Science",
+    "year": "2021",
+    "type": "SA2",
+    "school": "Tao Nan",
+    "filename": "P4_science_2021_SA2_-_Tao_Nan.pdf",
+    "path": "data/testpapersfree/P4_2021/P4_science_2021_SA2_-_Tao_Nan.pdf",
+    "sizeKB": 2185.71
+  },
+  {
+    "level": "P4",
+    "subject": "Chinese",
+    "year": "2020",
+    "type": "CA1",
+    "school": "Henry Park",
+    "filename": "P4_chinese_2020_CA1_-_Henry_Park.pdf",
+    "path": "data/testpapersfree/P4_2020/P4_chinese_2020_CA1_-_Henry_Park.pdf",
+    "sizeKB": 1604.9
+  },
+  {
+    "level": "P4",
+    "subject": "Chinese",
+    "year": "2020",
+    "type": "CA2",
+    "school": "Henry Park",
+    "filename": "P4_chinese_2020_CA2_-_Henry_Park.pdf",
+    "path": "data/testpapersfree/P4_2020/P4_chinese_2020_CA2_-_Henry_Park.pdf",
+    "sizeKB": 1707.44
+  },
+  {
+    "level": "P4",
+    "subject": "Chinese",
+    "year": "2020",
+    "type": "CA2",
+    "school": "Methodist Girls",
+    "filename": "P4_chinese_2020_CA2_-_Methodist_Girls.pdf",
+    "path": "data/testpapersfree/P4_2020/P4_chinese_2020_CA2_-_Methodist_Girls.pdf",
+    "sizeKB": 1814.26
+  },
+  {
+    "level": "P4",
+    "subject": "Chinese",
+    "year": "2020",
+    "type": "SA1",
+    "school": "Rosyth",
+    "filename": "P4_chinese_2020_SA1_-_Rosyth.pdf",
+    "path": "data/testpapersfree/P4_2020/P4_chinese_2020_SA1_-_Rosyth.pdf",
+    "sizeKB": 1347.03
   },
   {
     "level": "P4",
@@ -6354,6 +8014,16 @@
     "subject": "Chinese",
     "year": "2020",
     "type": "SA2",
+    "school": "Raffles",
+    "filename": "P4_chinese_2020_SA2_-_Raffles.pdf",
+    "path": "data/testpapersfree/P4_2020/P4_chinese_2020_SA2_-_Raffles.pdf",
+    "sizeKB": 2581.25
+  },
+  {
+    "level": "P4",
+    "subject": "Chinese",
+    "year": "2020",
+    "type": "SA2",
     "school": "Raffles Girls",
     "filename": "Primary_4_Chinese_2020_SA2_-_Raffles_Girls.pdf",
     "path": "data/testpapersfree/P4_2020/Primary_4_Chinese_2020_SA2_-_Raffles_Girls.pdf",
@@ -6403,6 +8073,116 @@
     "level": "P4",
     "subject": "English",
     "year": "2020",
+    "type": "CA1",
+    "school": "Catholic High",
+    "filename": "P4_english_2020_CA1_-_Catholic_High.pdf",
+    "path": "data/testpapersfree/P4_2020/P4_english_2020_CA1_-_Catholic_High.pdf",
+    "sizeKB": 1432.14
+  },
+  {
+    "level": "P4",
+    "subject": "English",
+    "year": "2020",
+    "type": "CA1",
+    "school": "Henry Park",
+    "filename": "P4_english_2020_CA1_-_Henry_Park.pdf",
+    "path": "data/testpapersfree/P4_2020/P4_english_2020_CA1_-_Henry_Park.pdf",
+    "sizeKB": 1995.47
+  },
+  {
+    "level": "P4",
+    "subject": "English",
+    "year": "2020",
+    "type": "CA1",
+    "school": "Maha Bodhi",
+    "filename": "P4_english_2020_CA1_-_Maha_Bodhi.pdf",
+    "path": "data/testpapersfree/P4_2020/P4_english_2020_CA1_-_Maha_Bodhi.pdf",
+    "sizeKB": 1812.24
+  },
+  {
+    "level": "P4",
+    "subject": "English",
+    "year": "2020",
+    "type": "CA2",
+    "school": "Maha Bodhi",
+    "filename": "P4_english_2020_CA2_-_Maha_Bodhi.pdf",
+    "path": "data/testpapersfree/P4_2020/P4_english_2020_CA2_-_Maha_Bodhi.pdf",
+    "sizeKB": 1417.23
+  },
+  {
+    "level": "P4",
+    "subject": "English",
+    "year": "2020",
+    "type": "CA2",
+    "school": "Nanyang",
+    "filename": "P4_english_2020_CA2_-_Nanyang.pdf",
+    "path": "data/testpapersfree/P4_2020/P4_english_2020_CA2_-_Nanyang.pdf",
+    "sizeKB": 1675.87
+  },
+  {
+    "level": "P4",
+    "subject": "English",
+    "year": "2020",
+    "type": "CA2",
+    "school": "Pei Chun",
+    "filename": "P4_english_2020_CA2_-_Pei_Chun.pdf",
+    "path": "data/testpapersfree/P4_2020/P4_english_2020_CA2_-_Pei_Chun.pdf",
+    "sizeKB": 2578.12
+  },
+  {
+    "level": "P4",
+    "subject": "English",
+    "year": "2020",
+    "type": "SA1",
+    "school": "ACS",
+    "filename": "P4_english_2020_SA1_-_ACS.pdf",
+    "path": "data/testpapersfree/P4_2020/P4_english_2020_SA1_-_ACS.pdf",
+    "sizeKB": 1954.17
+  },
+  {
+    "level": "P4",
+    "subject": "English",
+    "year": "2020",
+    "type": "SA1",
+    "school": "CHIJ St. Nicholas",
+    "filename": "P4_english_2020_SA1_-_CHIJ_St._Nicholas.pdf",
+    "path": "data/testpapersfree/P4_2020/P4_english_2020_SA1_-_CHIJ_St._Nicholas.pdf",
+    "sizeKB": 2475.51
+  },
+  {
+    "level": "P4",
+    "subject": "English",
+    "year": "2020",
+    "type": "SA1",
+    "school": "Methodist Girls",
+    "filename": "P4_english_2020_SA1_-_Methodist_Girls.pdf",
+    "path": "data/testpapersfree/P4_2020/P4_english_2020_SA1_-_Methodist_Girls.pdf",
+    "sizeKB": 3135.83
+  },
+  {
+    "level": "P4",
+    "subject": "English",
+    "year": "2020",
+    "type": "SA1",
+    "school": "Raffles",
+    "filename": "P4_english_2020_SA1_-_Raffles.pdf",
+    "path": "data/testpapersfree/P4_2020/P4_english_2020_SA1_-_Raffles.pdf",
+    "sizeKB": 1940.84
+  },
+  {
+    "level": "P4",
+    "subject": "English",
+    "year": "2020",
+    "type": "SA1",
+    "school": "Rosyth",
+    "filename": "P4_english_2020_SA1_-_Rosyth.pdf",
+    "path": "data/testpapersfree/P4_2020/P4_english_2020_SA1_-_Rosyth.pdf",
+    "sizeKB": 2207.75
+  },
+  {
+    "level": "P4",
+    "subject": "English",
+    "year": "2020",
     "type": "SA2",
     "school": "ACS",
     "filename": "P4_English_2020_SA2_-_ACS_Primary.pdf",
@@ -6438,6 +8218,16 @@
     "filename": "P4_English_2020_SA2_-_CHIJ.pdf",
     "path": "data/testpapersfree/P4_2020/P4_English_2020_SA2_-_CHIJ.pdf",
     "sizeKB": 932.07
+  },
+  {
+    "level": "P4",
+    "subject": "English",
+    "year": "2020",
+    "type": "SA2",
+    "school": "CHIJ St. Nicholas",
+    "filename": "P4_english_2020_SA2_-_CHIJ_St._Nicholas.pdf",
+    "path": "data/testpapersfree/P4_2020/P4_english_2020_SA2_-_CHIJ_St._Nicholas.pdf",
+    "sizeKB": 3374.12
   },
   {
     "level": "P4",
@@ -6573,6 +8363,116 @@
     "level": "P4",
     "subject": "Maths",
     "year": "2020",
+    "type": "CA1",
+    "school": "Catholic High",
+    "filename": "P4_maths_2020_CA1_-_Catholic_High.pdf",
+    "path": "data/testpapersfree/P4_2020/P4_maths_2020_CA1_-_Catholic_High.pdf",
+    "sizeKB": 1445.86
+  },
+  {
+    "level": "P4",
+    "subject": "Maths",
+    "year": "2020",
+    "type": "CA1",
+    "school": "Henry Park",
+    "filename": "P4_maths_2020_CA1_-_Henry_Park.pdf",
+    "path": "data/testpapersfree/P4_2020/P4_maths_2020_CA1_-_Henry_Park.pdf",
+    "sizeKB": 1431.1
+  },
+  {
+    "level": "P4",
+    "subject": "Maths",
+    "year": "2020",
+    "type": "CA1",
+    "school": "Maha Bodhi",
+    "filename": "P4_maths_2020_CA1_-_Maha_Bodhi.pdf",
+    "path": "data/testpapersfree/P4_2020/P4_maths_2020_CA1_-_Maha_Bodhi.pdf",
+    "sizeKB": 1334.54
+  },
+  {
+    "level": "P4",
+    "subject": "Maths",
+    "year": "2020",
+    "type": "CA1",
+    "school": "Methodist Girls",
+    "filename": "P4_maths_2020_CA1_-_Methodist_Girls.pdf",
+    "path": "data/testpapersfree/P4_2020/P4_maths_2020_CA1_-_Methodist_Girls.pdf",
+    "sizeKB": 1837.2
+  },
+  {
+    "level": "P4",
+    "subject": "Maths",
+    "year": "2020",
+    "type": "CA2",
+    "school": "Henry Park",
+    "filename": "P4_maths_2020_CA2_-_Henry_Park.pdf",
+    "path": "data/testpapersfree/P4_2020/P4_maths_2020_CA2_-_Henry_Park.pdf",
+    "sizeKB": 1827.74
+  },
+  {
+    "level": "P4",
+    "subject": "Maths",
+    "year": "2020",
+    "type": "CA2",
+    "school": "Maha Bodhi",
+    "filename": "P4_maths_2020_CA2_-_Maha_Bodhi.pdf",
+    "path": "data/testpapersfree/P4_2020/P4_maths_2020_CA2_-_Maha_Bodhi.pdf",
+    "sizeKB": 1566.84
+  },
+  {
+    "level": "P4",
+    "subject": "Maths",
+    "year": "2020",
+    "type": "CA2",
+    "school": "Nan Hua",
+    "filename": "P4_maths_2020_CA2_-_Nan_Hua.pdf",
+    "path": "data/testpapersfree/P4_2020/P4_maths_2020_CA2_-_Nan_Hua.pdf",
+    "sizeKB": 1153.47
+  },
+  {
+    "level": "P4",
+    "subject": "Maths",
+    "year": "2020",
+    "type": "CA2",
+    "school": "Rosyth",
+    "filename": "P4_maths_2020_CA2_-_Rosyth.pdf",
+    "path": "data/testpapersfree/P4_2020/P4_maths_2020_CA2_-_Rosyth.pdf",
+    "sizeKB": 1664.44
+  },
+  {
+    "level": "P4",
+    "subject": "Maths",
+    "year": "2020",
+    "type": "SA1",
+    "school": "Red Swastika",
+    "filename": "P4_maths_2020_SA1_-_Red_Swastika.pdf",
+    "path": "data/testpapersfree/P4_2020/P4_maths_2020_SA1_-_Red_Swastika.pdf",
+    "sizeKB": 3453.62
+  },
+  {
+    "level": "P4",
+    "subject": "Maths",
+    "year": "2020",
+    "type": "SA1",
+    "school": "Rosyth",
+    "filename": "P4_maths_2020_SA1_-_Rosyth.pdf",
+    "path": "data/testpapersfree/P4_2020/P4_maths_2020_SA1_-_Rosyth.pdf",
+    "sizeKB": 1663.42
+  },
+  {
+    "level": "P4",
+    "subject": "Maths",
+    "year": "2020",
+    "type": "SA1",
+    "school": "Tao Nan",
+    "filename": "P4_maths_2020_SA1_-_Tao_Nan.pdf",
+    "path": "data/testpapersfree/P4_2020/P4_maths_2020_SA1_-_Tao_Nan.pdf",
+    "sizeKB": 1492.67
+  },
+  {
+    "level": "P4",
+    "subject": "Maths",
+    "year": "2020",
     "type": "SA2",
     "school": "ACS",
     "filename": "P4_Maths_2020_SA2_-_ACS_Primary.pdf",
@@ -6608,6 +8508,16 @@
     "filename": "P4_Maths_2020_SA2_-_CHIJ.pdf",
     "path": "data/testpapersfree/P4_2020/P4_Maths_2020_SA2_-_CHIJ.pdf",
     "sizeKB": 1038.92
+  },
+  {
+    "level": "P4",
+    "subject": "Maths",
+    "year": "2020",
+    "type": "SA2",
+    "school": "CHIJ St. Nicholas",
+    "filename": "P4_maths_2020_SA2_-_CHIJ_St._Nicholas.pdf",
+    "path": "data/testpapersfree/P4_2020/P4_maths_2020_SA2_-_CHIJ_St._Nicholas.pdf",
+    "sizeKB": 3398.38
   },
   {
     "level": "P4",
@@ -6743,6 +8653,106 @@
     "level": "P4",
     "subject": "Science",
     "year": "2020",
+    "type": "CA1",
+    "school": "Nan Hua",
+    "filename": "P4_science_2020_CA1_-_Nan_Hua.pdf",
+    "path": "data/testpapersfree/P4_2020/P4_science_2020_CA1_-_Nan_Hua.pdf",
+    "sizeKB": 1789.42
+  },
+  {
+    "level": "P4",
+    "subject": "Science",
+    "year": "2020",
+    "type": "CA1",
+    "school": "Nanyang",
+    "filename": "P4_science_2020_CA1_-_Nanyang.pdf",
+    "path": "data/testpapersfree/P4_2020/P4_science_2020_CA1_-_Nanyang.pdf",
+    "sizeKB": 1719.32
+  },
+  {
+    "level": "P4",
+    "subject": "Science",
+    "year": "2020",
+    "type": "CA2",
+    "school": "Catholic High",
+    "filename": "P4_science_2020_CA2_-_Catholic_High.pdf",
+    "path": "data/testpapersfree/P4_2020/P4_science_2020_CA2_-_Catholic_High.pdf",
+    "sizeKB": 1895.37
+  },
+  {
+    "level": "P4",
+    "subject": "Science",
+    "year": "2020",
+    "type": "CA2",
+    "school": "Nan Hua",
+    "filename": "P4_science_2020_CA2_-_Nan_Hua.pdf",
+    "path": "data/testpapersfree/P4_2020/P4_science_2020_CA2_-_Nan_Hua.pdf",
+    "sizeKB": 1547.61
+  },
+  {
+    "level": "P4",
+    "subject": "Science",
+    "year": "2020",
+    "type": "CA2",
+    "school": "Pei Chun",
+    "filename": "P4_science_2020_CA2_-_Pei_Chun.pdf",
+    "path": "data/testpapersfree/P4_2020/P4_science_2020_CA2_-_Pei_Chun.pdf",
+    "sizeKB": 2918.54
+  },
+  {
+    "level": "P4",
+    "subject": "Science",
+    "year": "2020",
+    "type": "CA2",
+    "school": "Rosyth",
+    "filename": "P4_science_2020_CA2_-_Rosyth.pdf",
+    "path": "data/testpapersfree/P4_2020/P4_science_2020_CA2_-_Rosyth.pdf",
+    "sizeKB": 2493.94
+  },
+  {
+    "level": "P4",
+    "subject": "Science",
+    "year": "2020",
+    "type": "SA1",
+    "school": "CHIJ St. Nicholas",
+    "filename": "P4_science_2020_SA1_-_CHIJ_St._Nicholas.pdf",
+    "path": "data/testpapersfree/P4_2020/P4_science_2020_SA1_-_CHIJ_St._Nicholas.pdf",
+    "sizeKB": 3433.72
+  },
+  {
+    "level": "P4",
+    "subject": "Science",
+    "year": "2020",
+    "type": "SA1",
+    "school": "Raffles",
+    "filename": "P4_science_2020_SA1_-_Raffles.pdf",
+    "path": "data/testpapersfree/P4_2020/P4_science_2020_SA1_-_Raffles.pdf",
+    "sizeKB": 2073.87
+  },
+  {
+    "level": "P4",
+    "subject": "Science",
+    "year": "2020",
+    "type": "SA1",
+    "school": "Rosyth",
+    "filename": "P4_science_2020_SA1_-_Rosyth.pdf",
+    "path": "data/testpapersfree/P4_2020/P4_science_2020_SA1_-_Rosyth.pdf",
+    "sizeKB": 2494.97
+  },
+  {
+    "level": "P4",
+    "subject": "Science",
+    "year": "2020",
+    "type": "SA1",
+    "school": "Tao Nan",
+    "filename": "P4_science_2020_SA1_-_Tao_Nan.pdf",
+    "path": "data/testpapersfree/P4_2020/P4_science_2020_SA1_-_Tao_Nan.pdf",
+    "sizeKB": 4838.95
+  },
+  {
+    "level": "P4",
+    "subject": "Science",
+    "year": "2020",
     "type": "SA2",
     "school": "ACS",
     "filename": "P4_Science_2020_SA2_-_ACS_Primary.pdf",
@@ -6778,6 +8788,16 @@
     "filename": "P4_Science_2020_SA2_-_CHIJ.pdf",
     "path": "data/testpapersfree/P4_2020/P4_Science_2020_SA2_-_CHIJ.pdf",
     "sizeKB": 1134.72
+  },
+  {
+    "level": "P4",
+    "subject": "Science",
+    "year": "2020",
+    "type": "SA2",
+    "school": "CHIJ St. Nicholas",
+    "filename": "P4_science_2020_SA2_-_CHIJ_St._Nicholas.pdf",
+    "path": "data/testpapersfree/P4_2020/P4_science_2020_SA2_-_CHIJ_St._Nicholas.pdf",
+    "sizeKB": 4507.7
   },
   {
     "level": "P4",
@@ -6858,6 +8878,16 @@
     "filename": "P4_Science_2020_SA2_-_Pei_Chun.pdf",
     "path": "data/testpapersfree/P4_2020/P4_Science_2020_SA2_-_Pei_Chun.pdf",
     "sizeKB": 1554.55
+  },
+  {
+    "level": "P4",
+    "subject": "Science",
+    "year": "2020",
+    "type": "SA2",
+    "school": "Raffles",
+    "filename": "P4_science_2020_SA2_-_Raffles.pdf",
+    "path": "data/testpapersfree/P4_2020/P4_science_2020_SA2_-_Raffles.pdf",
+    "sizeKB": 4900.59
   },
   {
     "level": "P4",
@@ -6954,6 +8984,16 @@
     "subject": "Chinese",
     "year": "2018",
     "type": "SA1",
+    "school": "ACS",
+    "filename": "P4_Chinese_2018_SA1_-_ACS.pdf",
+    "path": "data/testpapersfree/P4_2018/P4_Chinese_2018_SA1_-_ACS.pdf",
+    "sizeKB": 326.23
+  },
+  {
+    "level": "P4",
+    "subject": "Chinese",
+    "year": "2018",
+    "type": "SA1",
     "school": "Anglo Chinese",
     "filename": "P4_Chinese_SA1_2018_-_Anglo_Chinese.pdf",
     "path": "data/testpapersfree/P4_2018/P4_Chinese_SA1_2018_-_Anglo_Chinese.pdf",
@@ -7004,6 +9044,16 @@
     "subject": "Chinese",
     "year": "2018",
     "type": "SA1",
+    "school": "Raffles",
+    "filename": "P4_Chinese_2018_SA1_-_Raffles.pdf",
+    "path": "data/testpapersfree/P4_2018/P4_Chinese_2018_SA1_-_Raffles.pdf",
+    "sizeKB": 435.96
+  },
+  {
+    "level": "P4",
+    "subject": "Chinese",
+    "year": "2018",
+    "type": "SA1",
     "school": "Raffles Girls",
     "filename": "P4_Chinese_SA1_2018_-_Raffles_Girls.pdf",
     "path": "data/testpapersfree/P4_2018/P4_Chinese_SA1_2018_-_Raffles_Girls.pdf",
@@ -7018,6 +9068,16 @@
     "filename": "P4_Chinese_SA1_2018_-_Singapore_Chinese_Girls.pdf",
     "path": "data/testpapersfree/P4_2018/P4_Chinese_SA1_2018_-_Singapore_Chinese_Girls.pdf",
     "sizeKB": 952.04
+  },
+  {
+    "level": "P4",
+    "subject": "Chinese",
+    "year": "2018",
+    "type": "SA2",
+    "school": "ACS",
+    "filename": "P4_Chinese_2018_SA2_-_ACS.pdf",
+    "path": "data/testpapersfree/P4_2018/P4_Chinese_2018_SA2_-_ACS.pdf",
+    "sizeKB": 394.54
   },
   {
     "level": "P4",
@@ -7058,6 +9118,16 @@
     "filename": "P4_Chinese_SA2_2018_-_Nanyang.pdf",
     "path": "data/testpapersfree/P4_2018/P4_Chinese_SA2_2018_-_Nanyang.pdf",
     "sizeKB": 724.99
+  },
+  {
+    "level": "P4",
+    "subject": "Chinese",
+    "year": "2018",
+    "type": "SA2",
+    "school": "Raffles",
+    "filename": "P4_Chinese_2018_SA2_-_Raffles.pdf",
+    "path": "data/testpapersfree/P4_2018/P4_Chinese_2018_SA2_-_Raffles.pdf",
+    "sizeKB": 389.64
   },
   {
     "level": "P4",
@@ -7128,6 +9198,16 @@
     "filename": "P4_English_CA2_2018_-_Red_Swastika.pdf",
     "path": "data/testpapersfree/P4_2018/P4_English_CA2_2018_-_Red_Swastika.pdf",
     "sizeKB": 618.12
+  },
+  {
+    "level": "P4",
+    "subject": "English",
+    "year": "2018",
+    "type": "SA1",
+    "school": "ACS",
+    "filename": "P4_English_2018_SA1_-_ACS.pdf",
+    "path": "data/testpapersfree/P4_2018/P4_English_2018_SA1_-_ACS.pdf",
+    "sizeKB": 552.29
   },
   {
     "level": "P4",
@@ -7234,6 +9314,16 @@
     "subject": "English",
     "year": "2018",
     "type": "SA1",
+    "school": "Raffles",
+    "filename": "P4_English_2018_SA1_-_Raffles.pdf",
+    "path": "data/testpapersfree/P4_2018/P4_English_2018_SA1_-_Raffles.pdf",
+    "sizeKB": 462.0
+  },
+  {
+    "level": "P4",
+    "subject": "English",
+    "year": "2018",
+    "type": "SA1",
     "school": "Raffles Girls",
     "filename": "P4_English_SA1_2018_-_Raffles_Girls.pdf",
     "path": "data/testpapersfree/P4_2018/P4_English_SA1_2018_-_Raffles_Girls.pdf",
@@ -7268,6 +9358,16 @@
     "filename": "P4_English_SA1_2018_-_Tao_Nan.pdf",
     "path": "data/testpapersfree/P4_2018/P4_English_SA1_2018_-_Tao_Nan.pdf",
     "sizeKB": 498.78
+  },
+  {
+    "level": "P4",
+    "subject": "English",
+    "year": "2018",
+    "type": "SA2",
+    "school": "ACS",
+    "filename": "P4_English_2018_SA2_-_ACS.pdf",
+    "path": "data/testpapersfree/P4_2018/P4_English_2018_SA2_-_ACS.pdf",
+    "sizeKB": 545.4
   },
   {
     "level": "P4",
@@ -7368,6 +9468,16 @@
     "filename": "P4_English_SA2_2018_-_Pei_Hwa.pdf",
     "path": "data/testpapersfree/P4_2018/P4_English_SA2_2018_-_Pei_Hwa.pdf",
     "sizeKB": 468.49
+  },
+  {
+    "level": "P4",
+    "subject": "English",
+    "year": "2018",
+    "type": "SA2",
+    "school": "Raffles",
+    "filename": "P4_English_2018_SA2_-_Raffles.pdf",
+    "path": "data/testpapersfree/P4_2018/P4_English_2018_SA2_-_Raffles.pdf",
+    "sizeKB": 541.35
   },
   {
     "level": "P4",
@@ -7694,6 +9804,16 @@
     "subject": "Maths",
     "year": "2018",
     "type": "SA1",
+    "school": "Raffles",
+    "filename": "P4_Maths_2018_SA1_-_Raffles.pdf",
+    "path": "data/testpapersfree/P4_2018/P4_Maths_2018_SA1_-_Raffles.pdf",
+    "sizeKB": 524.5
+  },
+  {
+    "level": "P4",
+    "subject": "Maths",
+    "year": "2018",
+    "type": "SA1",
     "school": "Raffles Girls",
     "filename": "P4_Maths_SA1_2018_-_Raffles_Girls.pdf",
     "path": "data/testpapersfree/P4_2018/P4_Maths_SA1_2018_-_Raffles_Girls.pdf",
@@ -7738,6 +9858,16 @@
     "filename": "P4_Maths_SA1_2018_-_Tao_Nan.pdf",
     "path": "data/testpapersfree/P4_2018/P4_Maths_SA1_2018_-_Tao_Nan.pdf",
     "sizeKB": 973.65
+  },
+  {
+    "level": "P4",
+    "subject": "Maths",
+    "year": "2018",
+    "type": "SA2",
+    "school": "ACS",
+    "filename": "P4_Maths_2018_SA2_-_ACS.pdf",
+    "path": "data/testpapersfree/P4_2018/P4_Maths_2018_SA2_-_ACS.pdf",
+    "sizeKB": 491.15
   },
   {
     "level": "P4",
@@ -7828,6 +9958,16 @@
     "filename": "P4_Maths_SA2_2018_-_Pei_Hwa.pdf",
     "path": "data/testpapersfree/P4_2018/P4_Maths_SA2_2018_-_Pei_Hwa.pdf",
     "sizeKB": 636.72
+  },
+  {
+    "level": "P4",
+    "subject": "Maths",
+    "year": "2018",
+    "type": "SA2",
+    "school": "Raffles",
+    "filename": "P4_Maths_2018_SA2_-_Raffles.pdf",
+    "path": "data/testpapersfree/P4_2018/P4_Maths_2018_SA2_-_Raffles.pdf",
+    "sizeKB": 597.9
   },
   {
     "level": "P4",
@@ -7934,6 +10074,16 @@
     "subject": "Science",
     "year": "2018",
     "type": "SA1",
+    "school": "ACS",
+    "filename": "P4_Science_2018_SA1_-_ACS.pdf",
+    "path": "data/testpapersfree/P4_2018/P4_Science_2018_SA1_-_ACS.pdf",
+    "sizeKB": 1072.91
+  },
+  {
+    "level": "P4",
+    "subject": "Science",
+    "year": "2018",
+    "type": "SA1",
     "school": "Ai Tong",
     "filename": "P4_Science_SA1_2018_-_Ai_Tong.pdf",
     "path": "data/testpapersfree/P4_2018/P4_Science_SA1_2018_-_Ai_Tong.pdf",
@@ -8024,6 +10174,16 @@
     "subject": "Science",
     "year": "2018",
     "type": "SA1",
+    "school": "Raffles",
+    "filename": "P4_Science_2018_SA1_-_Raffles.pdf",
+    "path": "data/testpapersfree/P4_2018/P4_Science_2018_SA1_-_Raffles.pdf",
+    "sizeKB": 1218.66
+  },
+  {
+    "level": "P4",
+    "subject": "Science",
+    "year": "2018",
+    "type": "SA1",
     "school": "Raffles Girls",
     "filename": "P4_Science_SA1_2018_-_Raffles_Girls.pdf",
     "path": "data/testpapersfree/P4_2018/P4_Science_SA1_2018_-_Raffles_Girls.pdf",
@@ -8068,6 +10228,16 @@
     "filename": "P4_Science_SA1_2018_-_Tao_Nan.pdf",
     "path": "data/testpapersfree/P4_2018/P4_Science_SA1_2018_-_Tao_Nan.pdf",
     "sizeKB": 1137.96
+  },
+  {
+    "level": "P4",
+    "subject": "Science",
+    "year": "2018",
+    "type": "SA2",
+    "school": "ACS",
+    "filename": "P4_Science_2018_SA2_-_ACS.pdf",
+    "path": "data/testpapersfree/P4_2018/P4_Science_2018_SA2_-_ACS.pdf",
+    "sizeKB": 930.6
   },
   {
     "level": "P4",
@@ -8174,6 +10344,16 @@
     "subject": "Science",
     "year": "2018",
     "type": "SA2",
+    "school": "Raffles",
+    "filename": "P4_Science_2018_SA2_-_Raffles.pdf",
+    "path": "data/testpapersfree/P4_2018/P4_Science_2018_SA2_-_Raffles.pdf",
+    "sizeKB": 1321.42
+  },
+  {
+    "level": "P4",
+    "subject": "Science",
+    "year": "2018",
+    "type": "SA2",
     "school": "Raffles Girls",
     "filename": "P4_Science_SA2_2018_-_Raffles_Girls.pdf",
     "path": "data/testpapersfree/P4_2018/P4_Science_SA2_2018_-_Raffles_Girls.pdf",
@@ -8218,1116 +10398,6 @@
     "filename": "P4_Science_SA2_2018_-_Tao_Nan.pdf",
     "path": "data/testpapersfree/P4_2018/P4_Science_SA2_2018_-_Tao_Nan.pdf",
     "sizeKB": 1545.05
-  },
-  {
-    "level": "P4",
-    "subject": "Chinese",
-    "year": "2017",
-    "type": "CA1",
-    "school": "Anglo Chinese",
-    "filename": "P4_Chinese_CA1_2017_-_Anglo_Chinese.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_Chinese_CA1_2017_-_Anglo_Chinese.pdf",
-    "sizeKB": 946.75
-  },
-  {
-    "level": "P4",
-    "subject": "Chinese",
-    "year": "2017",
-    "type": "CA1",
-    "school": "Pei Hwa",
-    "filename": "P4_Chinese_CA1_2017_-_Pei_Hwa.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_Chinese_CA1_2017_-_Pei_Hwa.pdf",
-    "sizeKB": 652.17
-  },
-  {
-    "level": "P4",
-    "subject": "Chinese",
-    "year": "2017",
-    "type": "CA1",
-    "school": "River Valley",
-    "filename": "P4_Chinese_CA1_2017_-_River_Valley.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_Chinese_CA1_2017_-_River_Valley.pdf",
-    "sizeKB": 1093.04
-  },
-  {
-    "level": "P4",
-    "subject": "Chinese",
-    "year": "2017",
-    "type": "CA1",
-    "school": "Rosyth",
-    "filename": "P4_Chinese_CA1_2017_-_Rosyth.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_Chinese_CA1_2017_-_Rosyth.pdf",
-    "sizeKB": 697.09
-  },
-  {
-    "level": "P4",
-    "subject": "Chinese",
-    "year": "2017",
-    "type": "CA2",
-    "school": "Pei Hwa",
-    "filename": "P4_Chinese_CA2_2017_-_Pei_Hwa.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_Chinese_CA2_2017_-_Pei_Hwa.pdf",
-    "sizeKB": 695.26
-  },
-  {
-    "level": "P4",
-    "subject": "Chinese",
-    "year": "2017",
-    "type": "CA2",
-    "school": "River Valley",
-    "filename": "P4_Chinese_CA2_2017_-_River_Valley.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_Chinese_CA2_2017_-_River_Valley.pdf",
-    "sizeKB": 890.29
-  },
-  {
-    "level": "P4",
-    "subject": "Chinese",
-    "year": "2017",
-    "type": "SA1",
-    "school": "Anglo Chinese",
-    "filename": "P4_Chinese_SA1_2017_-_Anglo_Chinese.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_Chinese_SA1_2017_-_Anglo_Chinese.pdf",
-    "sizeKB": 1244.09
-  },
-  {
-    "level": "P4",
-    "subject": "Chinese",
-    "year": "2017",
-    "type": "SA1",
-    "school": "CHIJ",
-    "filename": "P4_Chinese_SA1_2017_-_CHIJ.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_Chinese_SA1_2017_-_CHIJ.pdf",
-    "sizeKB": 1260.32
-  },
-  {
-    "level": "P4",
-    "subject": "Chinese",
-    "year": "2017",
-    "type": "SA1",
-    "school": "Methodist Girls",
-    "filename": "P4_Chinese_SA1_2017_-_Methodist_Girls.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_Chinese_SA1_2017_-_Methodist_Girls.pdf",
-    "sizeKB": 1018.42
-  },
-  {
-    "level": "P4",
-    "subject": "Chinese",
-    "year": "2017",
-    "type": "SA1",
-    "school": "Nan Hua",
-    "filename": "P4_Chinese_SA1_2017_-_Nan_Hua.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_Chinese_SA1_2017_-_Nan_Hua.pdf",
-    "sizeKB": 978.24
-  },
-  {
-    "level": "P4",
-    "subject": "Chinese",
-    "year": "2017",
-    "type": "SA1",
-    "school": "Nanyang",
-    "filename": "P4_Chinese_SA1_2017_-_Nanyang.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_Chinese_SA1_2017_-_Nanyang.pdf",
-    "sizeKB": 1032.59
-  },
-  {
-    "level": "P4",
-    "subject": "Chinese",
-    "year": "2017",
-    "type": "SA1",
-    "school": "Pei Hwa",
-    "filename": "P4_Chinese_SA1_2017_-_Pei_Hwa.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_Chinese_SA1_2017_-_Pei_Hwa.pdf",
-    "sizeKB": 793.21
-  },
-  {
-    "level": "P4",
-    "subject": "Chinese",
-    "year": "2017",
-    "type": "SA1",
-    "school": "Raffles Girls",
-    "filename": "P4_Chinese_SA1_2017_-_Raffles_Girls.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_Chinese_SA1_2017_-_Raffles_Girls.pdf",
-    "sizeKB": 1101.29
-  },
-  {
-    "level": "P4",
-    "subject": "Chinese",
-    "year": "2017",
-    "type": "SA1",
-    "school": "River Valley",
-    "filename": "P4_Chinese_SA1_2017_-_River_Valley.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_Chinese_SA1_2017_-_River_Valley.pdf",
-    "sizeKB": 894.46
-  },
-  {
-    "level": "P4",
-    "subject": "Chinese",
-    "year": "2017",
-    "type": "SA1",
-    "school": "Rosyth",
-    "filename": "P4_Chinese_SA1_2017_-_Rosyth.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_Chinese_SA1_2017_-_Rosyth.pdf",
-    "sizeKB": 777.12
-  },
-  {
-    "level": "P4",
-    "subject": "Chinese",
-    "year": "2017",
-    "type": "SA1",
-    "school": "Rulang",
-    "filename": "P4_Chinese_SA1_2017_-_Rulang.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_Chinese_SA1_2017_-_Rulang.pdf",
-    "sizeKB": 886.62
-  },
-  {
-    "level": "P4",
-    "subject": "Chinese",
-    "year": "2017",
-    "type": "SA1",
-    "school": "Tao Nan",
-    "filename": "P4_Chinese_SA1_2017_-_Tao_Nan.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_Chinese_SA1_2017_-_Tao_Nan.pdf",
-    "sizeKB": 908.06
-  },
-  {
-    "level": "P4",
-    "subject": "Chinese",
-    "year": "2017",
-    "type": "SA2",
-    "school": "Anglo Chinese",
-    "filename": "P4_Chinese_SA2_2017_-_Anglo_Chinese.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_Chinese_SA2_2017_-_Anglo_Chinese.pdf",
-    "sizeKB": 1222.68
-  },
-  {
-    "level": "P4",
-    "subject": "Chinese",
-    "year": "2017",
-    "type": "SA2",
-    "school": "CHIJ",
-    "filename": "P4_Chinese_SA2_2017_-_CHIJ.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_Chinese_SA2_2017_-_CHIJ.pdf",
-    "sizeKB": 901.06
-  },
-  {
-    "level": "P4",
-    "subject": "Chinese",
-    "year": "2017",
-    "type": "SA2",
-    "school": "Methodist Girls",
-    "filename": "P4_Chinese_SA2_2017_-_Methodist_Girls.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_Chinese_SA2_2017_-_Methodist_Girls.pdf",
-    "sizeKB": 1537.29
-  },
-  {
-    "level": "P4",
-    "subject": "Chinese",
-    "year": "2017",
-    "type": "SA2",
-    "school": "Nan Hua",
-    "filename": "P4_Chinese_SA2_2017_-_Nan_Hua.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_Chinese_SA2_2017_-_Nan_Hua.pdf",
-    "sizeKB": 1283.9
-  },
-  {
-    "level": "P4",
-    "subject": "Chinese",
-    "year": "2017",
-    "type": "SA2",
-    "school": "Nanyang",
-    "filename": "P4_Chinese_SA2_2017_-_Nanyang.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_Chinese_SA2_2017_-_Nanyang.pdf",
-    "sizeKB": 1071.42
-  },
-  {
-    "level": "P4",
-    "subject": "Chinese",
-    "year": "2017",
-    "type": "SA2",
-    "school": "Pei Hwa",
-    "filename": "P4_Chinese_SA2_2017_-_Pei_Hwa.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_Chinese_SA2_2017_-_Pei_Hwa.pdf",
-    "sizeKB": 825.68
-  },
-  {
-    "level": "P4",
-    "subject": "Chinese",
-    "year": "2017",
-    "type": "SA2",
-    "school": "River Valley",
-    "filename": "P4_Chinese_SA2_2017_-_River_Valley.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_Chinese_SA2_2017_-_River_Valley.pdf",
-    "sizeKB": 989.24
-  },
-  {
-    "level": "P4",
-    "subject": "Chinese",
-    "year": "2017",
-    "type": "SA2",
-    "school": "Rosyth",
-    "filename": "P4_Chinese_SA2_2017_-_Rosyth.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_Chinese_SA2_2017_-_Rosyth.pdf",
-    "sizeKB": 839.62
-  },
-  {
-    "level": "P4",
-    "subject": "Chinese",
-    "year": "2017",
-    "type": "SA2",
-    "school": "Rulang",
-    "filename": "P4_Chinese_SA2_2017_-_Rulang.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_Chinese_SA2_2017_-_Rulang.pdf",
-    "sizeKB": 889.32
-  },
-  {
-    "level": "P4",
-    "subject": "Chinese",
-    "year": "2017",
-    "type": "SA2",
-    "school": "Tao Nan",
-    "filename": "P4_Chinese_SA2_2017_-_Tao_Nan.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_Chinese_SA2_2017_-_Tao_Nan.pdf",
-    "sizeKB": 873.96
-  },
-  {
-    "level": "P4",
-    "subject": "English",
-    "year": "2017",
-    "type": "CA1",
-    "school": "Anglo Chinese",
-    "filename": "P4_English_CA1_2017_-_Anglo_Chinese.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_English_CA1_2017_-_Anglo_Chinese.pdf",
-    "sizeKB": 689.73
-  },
-  {
-    "level": "P4",
-    "subject": "English",
-    "year": "2017",
-    "type": "CA1",
-    "school": "Pei Hwa",
-    "filename": "P4_English_CA1_2017_-_Pei_Hwa.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_English_CA1_2017_-_Pei_Hwa.pdf",
-    "sizeKB": 668.88
-  },
-  {
-    "level": "P4",
-    "subject": "English",
-    "year": "2017",
-    "type": "CA1",
-    "school": "River Valley",
-    "filename": "P4_English_CA1_2017_-_River_Valley.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_English_CA1_2017_-_River_Valley.pdf",
-    "sizeKB": 1141.71
-  },
-  {
-    "level": "P4",
-    "subject": "English",
-    "year": "2017",
-    "type": "CA1",
-    "school": "Rosyth",
-    "filename": "P4_English_CA1_2017_-_Rosyth.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_English_CA1_2017_-_Rosyth.pdf",
-    "sizeKB": 416.5
-  },
-  {
-    "level": "P4",
-    "subject": "English",
-    "year": "2017",
-    "type": "CA2",
-    "school": "Pei Hwa",
-    "filename": "P4_English_CA2_2017_-_Pei_Hwa.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_English_CA2_2017_-_Pei_Hwa.pdf",
-    "sizeKB": 1051.65
-  },
-  {
-    "level": "P4",
-    "subject": "English",
-    "year": "2017",
-    "type": "CA2",
-    "school": "River Valley",
-    "filename": "P4_English_CA2_2017_-_River_Valley.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_English_CA2_2017_-_River_Valley.pdf",
-    "sizeKB": 1262.59
-  },
-  {
-    "level": "P4",
-    "subject": "English",
-    "year": "2017",
-    "type": "SA1",
-    "school": "Anglo Chinese",
-    "filename": "P4_English_SA1_2017_-_Anglo_Chinese.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_English_SA1_2017_-_Anglo_Chinese.pdf",
-    "sizeKB": 1243.06
-  },
-  {
-    "level": "P4",
-    "subject": "English",
-    "year": "2017",
-    "type": "SA1",
-    "school": "CHIJ",
-    "filename": "P4_English_SA1_2017_-_CHIJ.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_English_SA1_2017_-_CHIJ.pdf",
-    "sizeKB": 1597.94
-  },
-  {
-    "level": "P4",
-    "subject": "English",
-    "year": "2017",
-    "type": "SA1",
-    "school": "Methodist Girls",
-    "filename": "P4_English_SA1_2017_-_Methodist_Girls.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_English_SA1_2017_-_Methodist_Girls.pdf",
-    "sizeKB": 1687.42
-  },
-  {
-    "level": "P4",
-    "subject": "English",
-    "year": "2017",
-    "type": "SA1",
-    "school": "Nan Hua",
-    "filename": "P4_English_SA1_2017_-_Nan_Hua.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_English_SA1_2017_-_Nan_Hua.pdf",
-    "sizeKB": 1224.98
-  },
-  {
-    "level": "P4",
-    "subject": "English",
-    "year": "2017",
-    "type": "SA1",
-    "school": "Nanyang",
-    "filename": "P4_English_SA1_2017_-_Nanyang.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_English_SA1_2017_-_Nanyang.pdf",
-    "sizeKB": 949.98
-  },
-  {
-    "level": "P4",
-    "subject": "English",
-    "year": "2017",
-    "type": "SA1",
-    "school": "Pei Hwa",
-    "filename": "P4_English_SA1_2017_-_Pei_Hwa.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_English_SA1_2017_-_Pei_Hwa.pdf",
-    "sizeKB": 1393.18
-  },
-  {
-    "level": "P4",
-    "subject": "English",
-    "year": "2017",
-    "type": "SA1",
-    "school": "Raffles Girls",
-    "filename": "P4_English_SA1_2017_-_Raffles_Girls.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_English_SA1_2017_-_Raffles_Girls.pdf",
-    "sizeKB": 1644.7
-  },
-  {
-    "level": "P4",
-    "subject": "English",
-    "year": "2017",
-    "type": "SA1",
-    "school": "River Valley",
-    "filename": "P4_English_SA1_2017_-_River_Valley.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_English_SA1_2017_-_River_Valley.pdf",
-    "sizeKB": 1172.91
-  },
-  {
-    "level": "P4",
-    "subject": "English",
-    "year": "2017",
-    "type": "SA1",
-    "school": "Rosyth",
-    "filename": "P4_English_SA1_2017_-_Rosyth.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_English_SA1_2017_-_Rosyth.pdf",
-    "sizeKB": 1330.38
-  },
-  {
-    "level": "P4",
-    "subject": "English",
-    "year": "2017",
-    "type": "SA1",
-    "school": "Rulang",
-    "filename": "P4_English_SA1_2017_-_Rulang.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_English_SA1_2017_-_Rulang.pdf",
-    "sizeKB": 1578.45
-  },
-  {
-    "level": "P4",
-    "subject": "English",
-    "year": "2017",
-    "type": "SA1",
-    "school": "Tao Nan",
-    "filename": "P4_English_SA1_2017_-_Tao_Nan.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_English_SA1_2017_-_Tao_Nan.pdf",
-    "sizeKB": 1139.34
-  },
-  {
-    "level": "P4",
-    "subject": "English",
-    "year": "2017",
-    "type": "SA2",
-    "school": "Anglo Chinese",
-    "filename": "P4_English_SA2_2017_-_Anglo_Chinese.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_English_SA2_2017_-_Anglo_Chinese.pdf",
-    "sizeKB": 1276.36
-  },
-  {
-    "level": "P4",
-    "subject": "English",
-    "year": "2017",
-    "type": "SA2",
-    "school": "CHIJ",
-    "filename": "P4_English_SA2_2017_-_CHIJ.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_English_SA2_2017_-_CHIJ.pdf",
-    "sizeKB": 1485.04
-  },
-  {
-    "level": "P4",
-    "subject": "English",
-    "year": "2017",
-    "type": "SA2",
-    "school": "Methodist Girls",
-    "filename": "P4_English_SA2_2017_-_Methodist_Girls.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_English_SA2_2017_-_Methodist_Girls.pdf",
-    "sizeKB": 2018.38
-  },
-  {
-    "level": "P4",
-    "subject": "English",
-    "year": "2017",
-    "type": "SA2",
-    "school": "Nan Hua",
-    "filename": "P4_English_SA2_2017_-_Nan_Hua.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_English_SA2_2017_-_Nan_Hua.pdf",
-    "sizeKB": 1179.51
-  },
-  {
-    "level": "P4",
-    "subject": "English",
-    "year": "2017",
-    "type": "SA2",
-    "school": "Nanyang",
-    "filename": "P4_English_SA2_2017_-_Nanyang.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_English_SA2_2017_-_Nanyang.pdf",
-    "sizeKB": 1055.37
-  },
-  {
-    "level": "P4",
-    "subject": "English",
-    "year": "2017",
-    "type": "SA2",
-    "school": "Pei Hwa",
-    "filename": "P4_English_SA2_2017_-_Pei_Hwa.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_English_SA2_2017_-_Pei_Hwa.pdf",
-    "sizeKB": 1275.81
-  },
-  {
-    "level": "P4",
-    "subject": "English",
-    "year": "2017",
-    "type": "SA2",
-    "school": "Raffles Girls",
-    "filename": "P4_English_SA2_2017_-_Raffles_Girls.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_English_SA2_2017_-_Raffles_Girls.pdf",
-    "sizeKB": 1245.75
-  },
-  {
-    "level": "P4",
-    "subject": "English",
-    "year": "2017",
-    "type": "SA2",
-    "school": "River Valley",
-    "filename": "P4_English_SA2_2017_-_River_Valley.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_English_SA2_2017_-_River_Valley.pdf",
-    "sizeKB": 1256.48
-  },
-  {
-    "level": "P4",
-    "subject": "English",
-    "year": "2017",
-    "type": "SA2",
-    "school": "Rosyth",
-    "filename": "P4_English_SA2_2017_-_Rosyth.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_English_SA2_2017_-_Rosyth.pdf",
-    "sizeKB": 1316.52
-  },
-  {
-    "level": "P4",
-    "subject": "English",
-    "year": "2017",
-    "type": "SA2",
-    "school": "Rulang",
-    "filename": "P4_English_SA2_2017_-_Rulang.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_English_SA2_2017_-_Rulang.pdf",
-    "sizeKB": 1264.73
-  },
-  {
-    "level": "P4",
-    "subject": "English",
-    "year": "2017",
-    "type": "SA2",
-    "school": "Tao Nan",
-    "filename": "P4_English_SA2_2017_-_Tao_Nan.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_English_SA2_2017_-_Tao_Nan.pdf",
-    "sizeKB": 1169.13
-  },
-  {
-    "level": "P4",
-    "subject": "Maths",
-    "year": "2017",
-    "type": "CA1",
-    "school": "Anglo Chinese",
-    "filename": "P4_Maths_CA1_2017_-_Anglo_Chinese.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_Maths_CA1_2017_-_Anglo_Chinese.pdf",
-    "sizeKB": 902.71
-  },
-  {
-    "level": "P4",
-    "subject": "Maths",
-    "year": "2017",
-    "type": "CA1",
-    "school": "Pei Hwa",
-    "filename": "P4_Maths_CA1_2017_-_Pei_Hwa.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_Maths_CA1_2017_-_Pei_Hwa.pdf",
-    "sizeKB": 651.4
-  },
-  {
-    "level": "P4",
-    "subject": "Maths",
-    "year": "2017",
-    "type": "CA1",
-    "school": "River Valley",
-    "filename": "P4_Maths_CA1_2017_-_River_Valley.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_Maths_CA1_2017_-_River_Valley.pdf",
-    "sizeKB": 632.31
-  },
-  {
-    "level": "P4",
-    "subject": "Maths",
-    "year": "2017",
-    "type": "CA1",
-    "school": "Rosyth",
-    "filename": "P4_Maths_CA1_2017_-_Rosyth.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_Maths_CA1_2017_-_Rosyth.pdf",
-    "sizeKB": 765.41
-  },
-  {
-    "level": "P4",
-    "subject": "Maths",
-    "year": "2017",
-    "type": "CA2",
-    "school": "Pei Hwa",
-    "filename": "P4_Maths_CA2_2017_-_Pei_Hwa.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_Maths_CA2_2017_-_Pei_Hwa.pdf",
-    "sizeKB": 732.26
-  },
-  {
-    "level": "P4",
-    "subject": "Maths",
-    "year": "2017",
-    "type": "CA2",
-    "school": "River Valley",
-    "filename": "P4_Maths_CA2_2017_-_River_Valley.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_Maths_CA2_2017_-_River_Valley.pdf",
-    "sizeKB": 811.29
-  },
-  {
-    "level": "P4",
-    "subject": "Maths",
-    "year": "2017",
-    "type": "SA1",
-    "school": "Anglo Chinese",
-    "filename": "P4_Maths_SA1_2017_-_Anglo_Chinese.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_Maths_SA1_2017_-_Anglo_Chinese.pdf",
-    "sizeKB": 1413.22
-  },
-  {
-    "level": "P4",
-    "subject": "Maths",
-    "year": "2017",
-    "type": "SA1",
-    "school": "CHIJ",
-    "filename": "P4_Maths_SA1_2017_-_CHIJ.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_Maths_SA1_2017_-_CHIJ.pdf",
-    "sizeKB": 1421.13
-  },
-  {
-    "level": "P4",
-    "subject": "Maths",
-    "year": "2017",
-    "type": "SA1",
-    "school": "Methodist Girls",
-    "filename": "P4_Maths_SA1_2017_-_Methodist_Girls.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_Maths_SA1_2017_-_Methodist_Girls.pdf",
-    "sizeKB": 1447.75
-  },
-  {
-    "level": "P4",
-    "subject": "Maths",
-    "year": "2017",
-    "type": "SA1",
-    "school": "Nan Hua",
-    "filename": "P4_Maths_SA1_2017_-_Nan_Hua.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_Maths_SA1_2017_-_Nan_Hua.pdf",
-    "sizeKB": 1019.74
-  },
-  {
-    "level": "P4",
-    "subject": "Maths",
-    "year": "2017",
-    "type": "SA1",
-    "school": "Nanyang",
-    "filename": "P4_Maths_SA1_2017_-_Nanyang.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_Maths_SA1_2017_-_Nanyang.pdf",
-    "sizeKB": 1281.68
-  },
-  {
-    "level": "P4",
-    "subject": "Maths",
-    "year": "2017",
-    "type": "SA1",
-    "school": "Pei Hwa",
-    "filename": "P4_Maths_SA1_2017_-_Pei_Hwa.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_Maths_SA1_2017_-_Pei_Hwa.pdf",
-    "sizeKB": 1585.35
-  },
-  {
-    "level": "P4",
-    "subject": "Maths",
-    "year": "2017",
-    "type": "SA1",
-    "school": "Raffles Girls",
-    "filename": "P4_Maths_SA1_2017_-_Raffles_Girls.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_Maths_SA1_2017_-_Raffles_Girls.pdf",
-    "sizeKB": 1306.46
-  },
-  {
-    "level": "P4",
-    "subject": "Maths",
-    "year": "2017",
-    "type": "SA1",
-    "school": "River Valley",
-    "filename": "P4_Maths_SA1_2017_-_River_Valley.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_Maths_SA1_2017_-_River_Valley.pdf",
-    "sizeKB": 1212.65
-  },
-  {
-    "level": "P4",
-    "subject": "Maths",
-    "year": "2017",
-    "type": "SA1",
-    "school": "Rosyth",
-    "filename": "P4_Maths_SA1_2017_-_Rosyth.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_Maths_SA1_2017_-_Rosyth.pdf",
-    "sizeKB": 1360.47
-  },
-  {
-    "level": "P4",
-    "subject": "Maths",
-    "year": "2017",
-    "type": "SA1",
-    "school": "Rulang",
-    "filename": "P4_Maths_SA1_2017_-_Rulang.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_Maths_SA1_2017_-_Rulang.pdf",
-    "sizeKB": 1213.6
-  },
-  {
-    "level": "P4",
-    "subject": "Maths",
-    "year": "2017",
-    "type": "SA1",
-    "school": "Tao Nan",
-    "filename": "P4_Maths_SA1_2017_-_Tao_Nan.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_Maths_SA1_2017_-_Tao_Nan.pdf",
-    "sizeKB": 1369.26
-  },
-  {
-    "level": "P4",
-    "subject": "Maths",
-    "year": "2017",
-    "type": "SA2",
-    "school": "Anglo Chinese",
-    "filename": "P4_Maths_SA2_2017_-_Anglo_Chinese.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_Maths_SA2_2017_-_Anglo_Chinese.pdf",
-    "sizeKB": 1368.15
-  },
-  {
-    "level": "P4",
-    "subject": "Maths",
-    "year": "2017",
-    "type": "SA2",
-    "school": "CHIJ",
-    "filename": "P4_Maths_SA2_2017_-_CHIJ.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_Maths_SA2_2017_-_CHIJ.pdf",
-    "sizeKB": 1489.29
-  },
-  {
-    "level": "P4",
-    "subject": "Maths",
-    "year": "2017",
-    "type": "SA2",
-    "school": "Methodist Girls",
-    "filename": "P4_Maths_SA2_2017_-_Methodist_Girls.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_Maths_SA2_2017_-_Methodist_Girls.pdf",
-    "sizeKB": 1539.7
-  },
-  {
-    "level": "P4",
-    "subject": "Maths",
-    "year": "2017",
-    "type": "SA2",
-    "school": "Nan Hua",
-    "filename": "P4_Maths_SA2_2017_-_Nan_Hua.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_Maths_SA2_2017_-_Nan_Hua.pdf",
-    "sizeKB": 1286.71
-  },
-  {
-    "level": "P4",
-    "subject": "Maths",
-    "year": "2017",
-    "type": "SA2",
-    "school": "Nanyang",
-    "filename": "P4_Maths_SA2_2017_-_Nanyang.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_Maths_SA2_2017_-_Nanyang.pdf",
-    "sizeKB": 1279.16
-  },
-  {
-    "level": "P4",
-    "subject": "Maths",
-    "year": "2017",
-    "type": "SA2",
-    "school": "Pei Hwa",
-    "filename": "P4_Maths_SA2_2017_-_Pei_Hwa.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_Maths_SA2_2017_-_Pei_Hwa.pdf",
-    "sizeKB": 1419.72
-  },
-  {
-    "level": "P4",
-    "subject": "Maths",
-    "year": "2017",
-    "type": "SA2",
-    "school": "Raffles Girls",
-    "filename": "P4_Maths_SA2_2017_-_Raffles_Girls.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_Maths_SA2_2017_-_Raffles_Girls.pdf",
-    "sizeKB": 1480.25
-  },
-  {
-    "level": "P4",
-    "subject": "Maths",
-    "year": "2017",
-    "type": "SA2",
-    "school": "River Valley",
-    "filename": "P4_Maths_SA2_2017_-_River_Valley.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_Maths_SA2_2017_-_River_Valley.pdf",
-    "sizeKB": 1366.62
-  },
-  {
-    "level": "P4",
-    "subject": "Maths",
-    "year": "2017",
-    "type": "SA2",
-    "school": "Rosyth",
-    "filename": "P4_Maths_SA2_2017_-_Rosyth.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_Maths_SA2_2017_-_Rosyth.pdf",
-    "sizeKB": 1554.0
-  },
-  {
-    "level": "P4",
-    "subject": "Maths",
-    "year": "2017",
-    "type": "SA2",
-    "school": "Rulang",
-    "filename": "P4_Maths_SA2_2017_-_Rulang.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_Maths_SA2_2017_-_Rulang.pdf",
-    "sizeKB": 1399.04
-  },
-  {
-    "level": "P4",
-    "subject": "Maths",
-    "year": "2017",
-    "type": "SA2",
-    "school": "Tao Nan",
-    "filename": "P4_Maths_SA2_2017_-_Tao_Nan.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_Maths_SA2_2017_-_Tao_Nan.pdf",
-    "sizeKB": 1227.53
-  },
-  {
-    "level": "P4",
-    "subject": "Science",
-    "year": "2017",
-    "type": "CA1",
-    "school": "Anglo Chinese",
-    "filename": "P4_Science_CA1_2017_-_Anglo_Chinese.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_Science_CA1_2017_-_Anglo_Chinese.pdf",
-    "sizeKB": 1275.32
-  },
-  {
-    "level": "P4",
-    "subject": "Science",
-    "year": "2017",
-    "type": "CA1",
-    "school": "Pei Hwa",
-    "filename": "P4_Science_CA1_2017_-_Pei_Hwa.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_Science_CA1_2017_-_Pei_Hwa.pdf",
-    "sizeKB": 865.5
-  },
-  {
-    "level": "P4",
-    "subject": "Science",
-    "year": "2017",
-    "type": "CA1",
-    "school": "River Valley",
-    "filename": "P4_Science_CA1_2017_-_River_Valley.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_Science_CA1_2017_-_River_Valley.pdf",
-    "sizeKB": 1331.33
-  },
-  {
-    "level": "P4",
-    "subject": "Science",
-    "year": "2017",
-    "type": "CA1",
-    "school": "Rosyth",
-    "filename": "P4_Science_CA1_2017_-_Rosyth.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_Science_CA1_2017_-_Rosyth.pdf",
-    "sizeKB": 1227.12
-  },
-  {
-    "level": "P4",
-    "subject": "Science",
-    "year": "2017",
-    "type": "CA2",
-    "school": "Pei Hwa",
-    "filename": "P4_Science_CA2_2017_-_Pei_Hwa.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_Science_CA2_2017_-_Pei_Hwa.pdf",
-    "sizeKB": 802.26
-  },
-  {
-    "level": "P4",
-    "subject": "Science",
-    "year": "2017",
-    "type": "CA2",
-    "school": "River Valley",
-    "filename": "P4_Science_CA2_2017_-_River_Valley.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_Science_CA2_2017_-_River_Valley.pdf",
-    "sizeKB": 1388.96
-  },
-  {
-    "level": "P4",
-    "subject": "Science",
-    "year": "2017",
-    "type": "SA1",
-    "school": "Anglo Chinese",
-    "filename": "P4_Science_SA1_2017_-_Anglo_Chinese.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_Science_SA1_2017_-_Anglo_Chinese.pdf",
-    "sizeKB": 2980.07
-  },
-  {
-    "level": "P4",
-    "subject": "Science",
-    "year": "2017",
-    "type": "SA1",
-    "school": "CHIJ",
-    "filename": "P4_Science_SA1_2017_-_CHIJ.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_Science_SA1_2017_-_CHIJ.pdf",
-    "sizeKB": 2825.2
-  },
-  {
-    "level": "P4",
-    "subject": "Science",
-    "year": "2017",
-    "type": "SA1",
-    "school": "Methodist Girls",
-    "filename": "P4_Science_SA1_2017_-_Methodist_Girls.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_Science_SA1_2017_-_Methodist_Girls.pdf",
-    "sizeKB": 3772.12
-  },
-  {
-    "level": "P4",
-    "subject": "Science",
-    "year": "2017",
-    "type": "SA1",
-    "school": "Nan Hua",
-    "filename": "P4_Science_SA1_2017_-_Nan_Hua.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_Science_SA1_2017_-_Nan_Hua.pdf",
-    "sizeKB": 2708.36
-  },
-  {
-    "level": "P4",
-    "subject": "Science",
-    "year": "2017",
-    "type": "SA1",
-    "school": "Nanyang",
-    "filename": "P4_Science_SA1_2017_-_Nanyang.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_Science_SA1_2017_-_Nanyang.pdf",
-    "sizeKB": 3135.43
-  },
-  {
-    "level": "P4",
-    "subject": "Science",
-    "year": "2017",
-    "type": "SA1",
-    "school": "Pei Hwa",
-    "filename": "P4_Science_SA1_2017_-_Pei_Hwa.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_Science_SA1_2017_-_Pei_Hwa.pdf",
-    "sizeKB": 2176.5
-  },
-  {
-    "level": "P4",
-    "subject": "Science",
-    "year": "2017",
-    "type": "SA1",
-    "school": "Raffles Girls",
-    "filename": "P4_Science_SA1_2017_-_Raffles_Girls.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_Science_SA1_2017_-_Raffles_Girls.pdf",
-    "sizeKB": 3310.72
-  },
-  {
-    "level": "P4",
-    "subject": "Science",
-    "year": "2017",
-    "type": "SA1",
-    "school": "River Valley",
-    "filename": "P4_Science_SA1_2017_-_River_Valley.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_Science_SA1_2017_-_River_Valley.pdf",
-    "sizeKB": 710.06
-  },
-  {
-    "level": "P4",
-    "subject": "Science",
-    "year": "2017",
-    "type": "SA1",
-    "school": "Rosyth",
-    "filename": "P4_Science_SA1_2017_-_Rosyth.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_Science_SA1_2017_-_Rosyth.pdf",
-    "sizeKB": 3068.68
-  },
-  {
-    "level": "P4",
-    "subject": "Science",
-    "year": "2017",
-    "type": "SA1",
-    "school": "Rulang",
-    "filename": "P4_Science_SA1_2017_-_Rulang.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_Science_SA1_2017_-_Rulang.pdf",
-    "sizeKB": 3336.05
-  },
-  {
-    "level": "P4",
-    "subject": "Science",
-    "year": "2017",
-    "type": "SA1",
-    "school": "Tao Nan",
-    "filename": "P4_Science_SA1_2017_-_Tao_Nan.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_Science_SA1_2017_-_Tao_Nan.pdf",
-    "sizeKB": 2962.29
-  },
-  {
-    "level": "P4",
-    "subject": "Science",
-    "year": "2017",
-    "type": "SA2",
-    "school": "Anglo Chinese",
-    "filename": "P4_Science_SA2_2017_-_Anglo_Chinese.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_Science_SA2_2017_-_Anglo_Chinese.pdf",
-    "sizeKB": 2915.85
-  },
-  {
-    "level": "P4",
-    "subject": "Science",
-    "year": "2017",
-    "type": "SA2",
-    "school": "CHIJ",
-    "filename": "P4_Science_SA2_2017_-_CHIJ.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_Science_SA2_2017_-_CHIJ.pdf",
-    "sizeKB": 2999.09
-  },
-  {
-    "level": "P4",
-    "subject": "Science",
-    "year": "2017",
-    "type": "SA2",
-    "school": "Methodist Girls",
-    "filename": "P4_Science_SA2_2017_-_Methodist_Girls.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_Science_SA2_2017_-_Methodist_Girls.pdf",
-    "sizeKB": 3260.83
-  },
-  {
-    "level": "P4",
-    "subject": "Science",
-    "year": "2017",
-    "type": "SA2",
-    "school": "Nan Hua",
-    "filename": "P4_Science_SA2_2017_-_Nan_Hua.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_Science_SA2_2017_-_Nan_Hua.pdf",
-    "sizeKB": 3008.43
-  },
-  {
-    "level": "P4",
-    "subject": "Science",
-    "year": "2017",
-    "type": "SA2",
-    "school": "Nanyang",
-    "filename": "P4_Science_SA2_2017_-_Nanyang.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_Science_SA2_2017_-_Nanyang.pdf",
-    "sizeKB": 2983.02
-  },
-  {
-    "level": "P4",
-    "subject": "Science",
-    "year": "2017",
-    "type": "SA2",
-    "school": "Pei Hwa",
-    "filename": "P4_Science_SA2_2017_-_Pei_Hwa.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_Science_SA2_2017_-_Pei_Hwa.pdf",
-    "sizeKB": 3174.1
-  },
-  {
-    "level": "P4",
-    "subject": "Science",
-    "year": "2017",
-    "type": "SA2",
-    "school": "Raffles Girls",
-    "filename": "P4_Science_SA2_2017_-_Raffles_Girls.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_Science_SA2_2017_-_Raffles_Girls.pdf",
-    "sizeKB": 3116.8
-  },
-  {
-    "level": "P4",
-    "subject": "Science",
-    "year": "2017",
-    "type": "SA2",
-    "school": "River Valley",
-    "filename": "P4_Science_SA2_2017_-_River_Valley.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_Science_SA2_2017_-_River_Valley.pdf",
-    "sizeKB": 2533.3
-  },
-  {
-    "level": "P4",
-    "subject": "Science",
-    "year": "2017",
-    "type": "SA2",
-    "school": "Rosyth",
-    "filename": "P4_Science_SA2_2017_-_Rosyth.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_Science_SA2_2017_-_Rosyth.pdf",
-    "sizeKB": 3234.63
-  },
-  {
-    "level": "P4",
-    "subject": "Science",
-    "year": "2017",
-    "type": "SA2",
-    "school": "Rulang",
-    "filename": "P4_Science_SA2_2017_-_Rulang.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_Science_SA2_2017_-_Rulang.pdf",
-    "sizeKB": 3025.69
-  },
-  {
-    "level": "P4",
-    "subject": "Science",
-    "year": "2017",
-    "type": "SA2",
-    "school": "Tao Nan",
-    "filename": "P4_Science_SA2_2017_-_Tao_Nan.pdf",
-    "path": "data/testpapersfree/P4_2017/P4_Science_SA2_2017_-_Tao_Nan.pdf",
-    "sizeKB": 2523.43
   },
   {
     "level": "P4",
@@ -9484,6 +10554,16 @@
     "subject": "Chinese",
     "year": "2016",
     "type": "SA2",
+    "school": "ACS",
+    "filename": "P4_Chinese_2016_SA2_-_ACS.pdf",
+    "path": "data/testpapersfree/P4_2016/P4_Chinese_2016_SA2_-_ACS.pdf",
+    "sizeKB": 1098.26
+  },
+  {
+    "level": "P4",
+    "subject": "Chinese",
+    "year": "2016",
+    "type": "SA2",
     "school": "Ai Tong",
     "filename": "Primary_4_Chinese_SA2_2016_-_Ai_Tong.pdf",
     "path": "data/testpapersfree/P4_2016/Primary_4_Chinese_SA2_2016_-_Ai_Tong.pdf",
@@ -9518,6 +10598,16 @@
     "filename": "Primary_4_Chinese_SA2_2016_-_Maris_Stella_High.pdf",
     "path": "data/testpapersfree/P4_2016/Primary_4_Chinese_SA2_2016_-_Maris_Stella_High.pdf",
     "sizeKB": 1157.43
+  },
+  {
+    "level": "P4",
+    "subject": "Chinese",
+    "year": "2016",
+    "type": "SA2",
+    "school": "Methodist",
+    "filename": "P4_Chinese_2016_SA2_-_Methodist.pdf",
+    "path": "data/testpapersfree/P4_2016/P4_Chinese_2016_SA2_-_Methodist.pdf",
+    "sizeKB": 860.47
   },
   {
     "level": "P4",
@@ -9644,6 +10734,16 @@
     "subject": "English",
     "year": "2016",
     "type": "SA1",
+    "school": "ACS",
+    "filename": "P4_English_2016_SA1_-_ACS.pdf",
+    "path": "data/testpapersfree/P4_2016/P4_English_2016_SA1_-_ACS.pdf",
+    "sizeKB": 366.42
+  },
+  {
+    "level": "P4",
+    "subject": "English",
+    "year": "2016",
+    "type": "SA1",
     "school": "Ai Tong",
     "filename": "P4_English_SA1_2016_-_Ai_Tong.pdf",
     "path": "data/testpapersfree/P4_2016/P4_English_SA1_2016_-_Ai_Tong.pdf",
@@ -9758,6 +10858,16 @@
     "filename": "P4_English_SA1_2016_-_Temasek.pdf",
     "path": "data/testpapersfree/P4_2016/P4_English_SA1_2016_-_Temasek.pdf",
     "sizeKB": 1417.58
+  },
+  {
+    "level": "P4",
+    "subject": "English",
+    "year": "2016",
+    "type": "SA2",
+    "school": "ACS",
+    "filename": "P4_English_2016_SA2_-_ACS.pdf",
+    "path": "data/testpapersfree/P4_2016/P4_English_2016_SA2_-_ACS.pdf",
+    "sizeKB": 393.33
   },
   {
     "level": "P4",
@@ -9934,6 +11044,16 @@
     "subject": "Maths",
     "year": "2016",
     "type": "SA1",
+    "school": "ACS",
+    "filename": "P4_Maths_2016_SA1_-_ACS.pdf",
+    "path": "data/testpapersfree/P4_2016/P4_Maths_2016_SA1_-_ACS.pdf",
+    "sizeKB": 301.36
+  },
+  {
+    "level": "P4",
+    "subject": "Maths",
+    "year": "2016",
+    "type": "SA1",
     "school": "Ai Tong",
     "filename": "P4_Maths_SA1_2016_-_Ai_Tong.pdf",
     "path": "data/testpapersfree/P4_2016/P4_Maths_SA1_2016_-_Ai_Tong.pdf",
@@ -10048,6 +11168,16 @@
     "filename": "P4_Maths_SA1_2016_-_Temasek.pdf",
     "path": "data/testpapersfree/P4_2016/P4_Maths_SA1_2016_-_Temasek.pdf",
     "sizeKB": 1528.94
+  },
+  {
+    "level": "P4",
+    "subject": "Maths",
+    "year": "2016",
+    "type": "SA2",
+    "school": "ACS",
+    "filename": "P4_Maths_2016_SA2_-_ACS.pdf",
+    "path": "data/testpapersfree/P4_2016/P4_Maths_2016_SA2_-_ACS.pdf",
+    "sizeKB": 283.3
   },
   {
     "level": "P4",
@@ -10218,6 +11348,16 @@
     "filename": "P4_Science_CA1_2016_-_Rosyth.pdf",
     "path": "data/testpapersfree/P4_2016/P4_Science_CA1_2016_-_Rosyth.pdf",
     "sizeKB": 921.15
+  },
+  {
+    "level": "P4",
+    "subject": "Science",
+    "year": "2016",
+    "type": "SA1",
+    "school": "ACS",
+    "filename": "P4_Science_2016_SA1_-_ACS.pdf",
+    "path": "data/testpapersfree/P4_2016/P4_Science_2016_SA1_-_ACS.pdf",
+    "sizeKB": 608.2
   },
   {
     "level": "P4",
